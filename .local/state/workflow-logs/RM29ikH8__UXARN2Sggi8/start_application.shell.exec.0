@@ -1,0 +1,142 @@
+Starting Chain-IQ backend (PHP + SQLite)...
+PHP backend started (PID: 1828)
+Starting Chain-IQ frontend (React)...
+[Thu Apr 16 21:17:58 2026] PHP 8.2.29 Development Server (http://127.0.0.1:8000) started
+
+> chain-iq-frontend@0.1.0 start
+> cross-env PORT=5000 HOST=0.0.0.0 DANGEROUSLY_DISABLE_HOST_CHECK=true react-scripts start
+
+[1G[0K[baseline-browser-mapping] The data in this module is over two months old.  To ensure accurate Baseline data, please update: `npm i baseline-browser-mapping@latest -D`
+[36mAttempting to bind to HOST environment variable: [33m[1m0.0.0.0[22m[39m[36m[39m
+If this was unintentional, check that you haven't mistakenly set it in your shell.
+Learn more here: [33mhttps://cra.link/advanced-config[39m
+
+Browserslist: browsers data (caniuse-lite) is 6 months old. Please run:
+  npx update-browserslist-db@latest
+  Why you should do it regularly: https://github.com/browserslist/update-db#readme
+(node:1858) [DEP_WEBPACK_DEV_SERVER_ON_AFTER_SETUP_MIDDLEWARE] DeprecationWarning: 'onAfterSetupMiddleware' option is deprecated. Please use the 'setupMiddlewares' option.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:1858) [DEP_WEBPACK_DEV_SERVER_ON_BEFORE_SETUP_MIDDLEWARE] DeprecationWarning: 'onBeforeSetupMiddleware' option is deprecated. Please use the 'setupMiddlewares' option.
+[2J[3J[H[36mStarting the development server...[39m
+[36m[39m
+[2J[3J[H[32mCompiled successfully![39m
+
+You can now view [1mchain-iq-frontend[22m in the browser.
+
+  [1mLocal:[22m            http://localhost:[1m5000[22m
+  [1mOn Your Network:[22m  http://172.24.0.2:[1m5000[22m
+
+Note that the development build is not optimized.
+To create a production build, use [36mnpm run build[39m.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[Thu Apr 16 21:18:04 2026] 127.0.0.1:56940 Accepted
+[Thu Apr 16 21:18:04 2026] 127.0.0.1:56942 Accepted
+[Thu Apr 16 21:18:04 2026] 127.0.0.1:56948 Accepted
+[Thu Apr 16 21:18:04 2026] 127.0.0.1:56952 Accepted
+[Thu Apr 16 21:18:04 2026] 127.0.0.1:56960 Accepted
+[Thu Apr 16 21:18:04 2026] 127.0.0.1:56940 Closing
+[Thu Apr 16 21:18:04 2026] 127.0.0.1:56964 Accepted
+[Thu Apr 16 21:18:04 2026] 127.0.0.1:56942 Closing
+[Thu Apr 16 21:18:04 2026] 127.0.0.1:56948 Closing
+[Thu Apr 16 21:18:04 2026] 127.0.0.1:56952 Closing
+[Thu Apr 16 21:18:04 2026] 127.0.0.1:56960 Closing
+[Thu Apr 16 21:18:04 2026] 127.0.0.1:56964 Closing
+[Thu Apr 16 21:18:04 2026] 127.0.0.1:56974 Accepted
+[Thu Apr 16 21:18:04 2026] 127.0.0.1:56974 Closing
+[Thu Apr 16 21:18:04 2026] 127.0.0.1:56986 Accepted
+[Thu Apr 16 21:18:04 2026] 127.0.0.1:56986 Closing
+[Thu Apr 16 21:18:04 2026] 127.0.0.1:57000 Accepted
+[Thu Apr 16 21:18:04 2026] 127.0.0.1:57010 Accepted
+[Thu Apr 16 21:18:04 2026] 127.0.0.1:57016 Accepted
+[Thu Apr 16 21:18:04 2026] 127.0.0.1:57024 Accepted
+[Thu Apr 16 21:18:04 2026] 127.0.0.1:57000 Closing
+[Thu Apr 16 21:18:04 2026] 127.0.0.1:57010 Closing
+[Thu Apr 16 21:18:04 2026] 127.0.0.1:57016 Closing
+[Thu Apr 16 21:18:04 2026] 127.0.0.1:57024 Closing
+[Thu Apr 16 21:18:06 2026] 127.0.0.1:57036 Accepted
+[Thu Apr 16 21:18:06 2026] 127.0.0.1:57036 Closing
+[Thu Apr 16 21:18:06 2026] 127.0.0.1:57044 Accepted
+[Thu Apr 16 21:18:06 2026] 127.0.0.1:57044 Closing
+[Thu Apr 16 21:18:06 2026] 127.0.0.1:57054 Accepted
+[Thu Apr 16 21:18:06 2026] 127.0.0.1:57066 Accepted
+[Thu Apr 16 21:18:06 2026] 127.0.0.1:57054 Closing
+[Thu Apr 16 21:18:06 2026] 127.0.0.1:57066 Closing
+[Thu Apr 16 21:18:06 2026] 127.0.0.1:57072 Accepted
+[Thu Apr 16 21:18:06 2026] 127.0.0.1:57072 Closing
+[Thu Apr 16 21:18:06 2026] 127.0.0.1:57084 Accepted
+[Thu Apr 16 21:18:06 2026] 127.0.0.1:57084 Closing
+[Thu Apr 16 21:18:06 2026] 127.0.0.1:57090 Accepted
+[Thu Apr 16 21:18:06 2026] 127.0.0.1:57090 Closing
+[Thu Apr 16 21:18:06 2026] 127.0.0.1:57106 Accepted
+[Thu Apr 16 21:18:06 2026] 127.0.0.1:57106 Closing
+[Thu Apr 16 21:18:06 2026] 127.0.0.1:57114 Accepted
+[Thu Apr 16 21:18:06 2026] 127.0.0.1:57130 Accepted
+[Thu Apr 16 21:18:06 2026] 127.0.0.1:57114 Closing
+[Thu Apr 16 21:18:06 2026] 127.0.0.1:57130 Closing
+[Thu Apr 16 21:18:06 2026] 127.0.0.1:57142 Accepted
+[Thu Apr 16 21:18:06 2026] 127.0.0.1:57142 Closing
+[Thu Apr 16 21:18:06 2026] 127.0.0.1:57156 Accepted
+[Thu Apr 16 21:18:06 2026] 127.0.0.1:57156 Closing
+[Thu Apr 16 21:18:10 2026] 127.0.0.1:50490 Accepted
+[Thu Apr 16 21:18:10 2026] 127.0.0.1:50490 Closing
+[Thu Apr 16 21:18:10 2026] 127.0.0.1:50506 Accepted
+[Thu Apr 16 21:18:10 2026] 127.0.0.1:50506 Closing
+[Thu Apr 16 21:18:10 2026] 127.0.0.1:50514 Accepted
+[Thu Apr 16 21:18:10 2026] 127.0.0.1:50520 Accepted
+[Thu Apr 16 21:18:10 2026] 127.0.0.1:50532 Accepted
+[Thu Apr 16 21:18:10 2026] 127.0.0.1:50540 Accepted
+[Thu Apr 16 21:18:10 2026] 127.0.0.1:50514 Closing
+[Thu Apr 16 21:18:10 2026] 127.0.0.1:50520 Closing
+[Thu Apr 16 21:18:10 2026] 127.0.0.1:50532 Closing
+[Thu Apr 16 21:18:10 2026] 127.0.0.1:50540 Closing
+[Thu Apr 16 21:18:10 2026] 127.0.0.1:50546 Accepted
+[Thu Apr 16 21:18:10 2026] 127.0.0.1:50546 Closing
+[Thu Apr 16 21:18:10 2026] 127.0.0.1:50558 Accepted
+[Thu Apr 16 21:18:10 2026] 127.0.0.1:50564 Accepted
+[Thu Apr 16 21:18:10 2026] 127.0.0.1:50566 Accepted
+[Thu Apr 16 21:18:10 2026] 127.0.0.1:50582 Accepted
+[Thu Apr 16 21:18:10 2026] 127.0.0.1:50590 Accepted
+[Thu Apr 16 21:18:10 2026] 127.0.0.1:50558 Closing
+[Thu Apr 16 21:18:10 2026] 127.0.0.1:50564 Closing
+[Thu Apr 16 21:18:10 2026] 127.0.0.1:50566 Closing
+[Thu Apr 16 21:18:10 2026] 127.0.0.1:50582 Closing
+[Thu Apr 16 21:18:10 2026] 127.0.0.1:50590 Closing
+[Thu Apr 16 21:18:14 2026] 127.0.0.1:50602 Accepted
+[Thu Apr 16 21:18:14 2026] 127.0.0.1:50602 Closing
+[Thu Apr 16 21:18:14 2026] 127.0.0.1:50610 Accepted
+[Thu Apr 16 21:18:14 2026] 127.0.0.1:50610 Closing
+[Thu Apr 16 21:18:14 2026] 127.0.0.1:50618 Accepted
+[Thu Apr 16 21:18:14 2026] 127.0.0.1:50628 Accepted
+[Thu Apr 16 21:18:14 2026] 127.0.0.1:50618 Closing
+[Thu Apr 16 21:18:14 2026] 127.0.0.1:50628 Closing
+[Thu Apr 16 21:18:14 2026] 127.0.0.1:50636 Accepted
+[Thu Apr 16 21:18:14 2026] 127.0.0.1:50636 Closing
+[Thu Apr 16 21:18:14 2026] 127.0.0.1:50648 Accepted
+[Thu Apr 16 21:18:14 2026] 127.0.0.1:50648 Closing
+[Thu Apr 16 21:18:14 2026] 127.0.0.1:50650 Accepted
+[Thu Apr 16 21:18:14 2026] 127.0.0.1:50650 Closing
+[Thu Apr 16 21:18:14 2026] 127.0.0.1:50656 Accepted
+[Thu Apr 16 21:18:14 2026] 127.0.0.1:50656 Closing
+[Thu Apr 16 21:18:14 2026] 127.0.0.1:50666 Accepted
+[Thu Apr 16 21:18:14 2026] 127.0.0.1:50666 Closing
+[Thu Apr 16 21:18:14 2026] 127.0.0.1:50680 Accepted
+[Thu Apr 16 21:18:14 2026] 127.0.0.1:50680 Closing
+[Thu Apr 16 21:18:14 2026] 127.0.0.1:50692 Accepted
+[Thu Apr 16 21:18:14 2026] 127.0.0.1:50692 Closing
+[Thu Apr 16 21:18:14 2026] 127.0.0.1:50694 Accepted
+[Thu Apr 16 21:18:14 2026] 127.0.0.1:50694 Closing
+[Thu Apr 16 21:18:14 2026] 127.0.0.1:50706 Accepted
+[Thu Apr 16 21:18:14 2026] 127.0.0.1:50706 Closing
+[2J[3J[HCompiling...
+[2J[3J[H[32mCompiled successfully![39m
+
+You can now view [1mchain-iq-frontend[22m in the browser.
+
+  [1mLocal:[22m            http://localhost:[1m5000[22m
+  [1mOn Your Network:[22m  http://172.24.0.2:[1m5000[22m
+
+Note that the development build is not optimized.
+To create a production build, use [36mnpm run build[39m.
+
+webpack compiled [1m[32msuccessfully[39m[22m

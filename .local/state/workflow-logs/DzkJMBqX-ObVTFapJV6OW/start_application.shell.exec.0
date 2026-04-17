@@ -1,0 +1,766 @@
+Starting Chain-IQ backend (PHP + SQLite)...
+PHP backend started (PID: 2741)
+Starting Chain-IQ frontend (React)...
+[Thu Apr 16 21:22:32 2026] PHP 8.2.29 Development Server (http://127.0.0.1:8000) started
+
+> chain-iq-frontend@0.1.0 start
+> cross-env PORT=5000 HOST=0.0.0.0 DANGEROUSLY_DISABLE_HOST_CHECK=true react-scripts start
+
+[1G[0K[baseline-browser-mapping] The data in this module is over two months old.  To ensure accurate Baseline data, please update: `npm i baseline-browser-mapping@latest -D`
+[36mAttempting to bind to HOST environment variable: [33m[1m0.0.0.0[22m[39m[36m[39m
+If this was unintentional, check that you haven't mistakenly set it in your shell.
+Learn more here: [33mhttps://cra.link/advanced-config[39m
+
+Browserslist: browsers data (caniuse-lite) is 6 months old. Please run:
+  npx update-browserslist-db@latest
+  Why you should do it regularly: https://github.com/browserslist/update-db#readme
+(node:2771) [DEP_WEBPACK_DEV_SERVER_ON_AFTER_SETUP_MIDDLEWARE] DeprecationWarning: 'onAfterSetupMiddleware' option is deprecated. Please use the 'setupMiddlewares' option.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:2771) [DEP_WEBPACK_DEV_SERVER_ON_BEFORE_SETUP_MIDDLEWARE] DeprecationWarning: 'onBeforeSetupMiddleware' option is deprecated. Please use the 'setupMiddlewares' option.
+[2J[3J[H[36mStarting the development server...[39m
+[36m[39m
+[2J[3J[H[32mCompiled successfully![39m
+
+You can now view [1mchain-iq-frontend[22m in the browser.
+
+  [1mLocal:[22m            http://localhost:[1m5000[22m
+  [1mOn Your Network:[22m  http://172.24.0.2:[1m5000[22m
+
+Note that the development build is not optimized.
+To create a production build, use [36mnpm run build[39m.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[Thu Apr 16 21:22:38 2026] 127.0.0.1:52910 Accepted
+[Thu Apr 16 21:22:38 2026] 127.0.0.1:52924 Accepted
+[Thu Apr 16 21:22:38 2026] 127.0.0.1:52910 Closing
+[Thu Apr 16 21:22:38 2026] 127.0.0.1:52932 Accepted
+[Thu Apr 16 21:22:38 2026] 127.0.0.1:52924 Closing
+[Thu Apr 16 21:22:38 2026] 127.0.0.1:52936 Accepted
+[Thu Apr 16 21:22:38 2026] 127.0.0.1:52932 Closing
+[Thu Apr 16 21:22:38 2026] 127.0.0.1:52944 Accepted
+[Thu Apr 16 21:22:38 2026] 127.0.0.1:52936 Closing
+[Thu Apr 16 21:22:38 2026] 127.0.0.1:52956 Accepted
+[Thu Apr 16 21:22:38 2026] 127.0.0.1:52944 Closing
+[Thu Apr 16 21:22:38 2026] 127.0.0.1:52956 Closing
+[Thu Apr 16 21:22:38 2026] 127.0.0.1:52968 Accepted
+[Thu Apr 16 21:22:38 2026] 127.0.0.1:52968 Closing
+[Thu Apr 16 21:22:38 2026] 127.0.0.1:52980 Accepted
+[Thu Apr 16 21:22:38 2026] 127.0.0.1:52980 Closing
+[Thu Apr 16 21:22:38 2026] 127.0.0.1:52988 Accepted
+[Thu Apr 16 21:22:38 2026] 127.0.0.1:52990 Accepted
+[Thu Apr 16 21:22:38 2026] 127.0.0.1:52988 Closing
+[Thu Apr 16 21:22:38 2026] 127.0.0.1:52990 Closing
+[Thu Apr 16 21:22:38 2026] 127.0.0.1:52992 Accepted
+[Thu Apr 16 21:22:38 2026] 127.0.0.1:52992 Closing
+[Thu Apr 16 21:22:38 2026] 127.0.0.1:53000 Accepted
+[Thu Apr 16 21:22:38 2026] 127.0.0.1:53002 Accepted
+[Thu Apr 16 21:22:38 2026] 127.0.0.1:53000 Closing
+[Thu Apr 16 21:22:38 2026] 127.0.0.1:53002 Closing
+[Thu Apr 16 21:22:38 2026] 127.0.0.1:53010 Accepted
+[Thu Apr 16 21:22:38 2026] 127.0.0.1:53010 Closing
+[Thu Apr 16 21:22:38 2026] 127.0.0.1:53018 Accepted
+[Thu Apr 16 21:22:38 2026] 127.0.0.1:53018 Closing
+[Thu Apr 16 21:22:38 2026] 127.0.0.1:53020 Accepted
+[Thu Apr 16 21:22:38 2026] 127.0.0.1:53020 Closing
+[Thu Apr 16 21:22:38 2026] 127.0.0.1:53024 Accepted
+[Thu Apr 16 21:22:38 2026] 127.0.0.1:53026 Accepted
+[Thu Apr 16 21:22:38 2026] 127.0.0.1:53024 Closing
+[Thu Apr 16 21:22:38 2026] 127.0.0.1:53026 Closing
+[Thu Apr 16 21:22:38 2026] 127.0.0.1:53032 Accepted
+[Thu Apr 16 21:22:38 2026] 127.0.0.1:53040 Accepted
+[Thu Apr 16 21:22:38 2026] 127.0.0.1:53032 Closing
+[Thu Apr 16 21:22:38 2026] 127.0.0.1:53040 Closing
+[Thu Apr 16 21:22:38 2026] 127.0.0.1:53056 Accepted
+[Thu Apr 16 21:22:38 2026] 127.0.0.1:53056 Closing
+[Thu Apr 16 21:22:38 2026] 127.0.0.1:53064 Accepted
+[Thu Apr 16 21:22:38 2026] 127.0.0.1:53064 Closing
+[Thu Apr 16 21:22:38 2026] 127.0.0.1:53066 Accepted
+[Thu Apr 16 21:22:38 2026] 127.0.0.1:53066 Closing
+[Thu Apr 16 21:22:38 2026] 127.0.0.1:53072 Accepted
+[Thu Apr 16 21:22:38 2026] 127.0.0.1:53072 Closing
+[Thu Apr 16 21:22:38 2026] 127.0.0.1:53082 Accepted
+[Thu Apr 16 21:22:38 2026] 127.0.0.1:53082 Closing
+[Thu Apr 16 21:22:46 2026] 127.0.0.1:51690 Accepted
+[Thu Apr 16 21:22:46 2026] 127.0.0.1:51702 Accepted
+[Thu Apr 16 21:22:46 2026] 127.0.0.1:51690 Closing
+[Thu Apr 16 21:22:46 2026] 127.0.0.1:51702 Closing
+[Thu Apr 16 21:22:46 2026] 127.0.0.1:51704 Accepted
+[Thu Apr 16 21:22:46 2026] 127.0.0.1:51718 Accepted
+[Thu Apr 16 21:22:46 2026] 127.0.0.1:51704 Closing
+[Thu Apr 16 21:22:46 2026] 127.0.0.1:51720 Accepted
+[Thu Apr 16 21:22:46 2026] 127.0.0.1:51718 Closing
+[Thu Apr 16 21:22:46 2026] 127.0.0.1:51724 Accepted
+[Thu Apr 16 21:22:46 2026] 127.0.0.1:51720 Closing
+[Thu Apr 16 21:22:46 2026] 127.0.0.1:51724 Closing
+[Thu Apr 16 21:22:46 2026] 127.0.0.1:51740 Accepted
+[Thu Apr 16 21:22:46 2026] 127.0.0.1:51740 Closing
+[Thu Apr 16 21:22:46 2026] 127.0.0.1:51756 Accepted
+[Thu Apr 16 21:22:46 2026] 127.0.0.1:51758 Accepted
+[Thu Apr 16 21:22:46 2026] 127.0.0.1:51756 Closing
+[Thu Apr 16 21:22:46 2026] 127.0.0.1:51760 Accepted
+[Thu Apr 16 21:22:46 2026] 127.0.0.1:51760 Closing
+[Thu Apr 16 21:22:46 2026] 127.0.0.1:51758 Closing
+[Thu Apr 16 21:22:46 2026] 127.0.0.1:51776 Accepted
+[Thu Apr 16 21:22:46 2026] 127.0.0.1:51776 Closing
+[Thu Apr 16 21:22:46 2026] 127.0.0.1:51782 Accepted
+[Thu Apr 16 21:22:46 2026] 127.0.0.1:51782 Closing
+[Thu Apr 16 21:22:46 2026] 127.0.0.1:51798 Accepted
+[Thu Apr 16 21:22:46 2026] 127.0.0.1:51798 Closing
+[Thu Apr 16 21:25:34 2026] 127.0.0.1:47472 Accepted
+[Thu Apr 16 21:25:34 2026] 127.0.0.1:47478 Accepted
+[Thu Apr 16 21:25:34 2026] 127.0.0.1:47472 Closing
+[Thu Apr 16 21:25:34 2026] 127.0.0.1:47478 Closing
+[Thu Apr 16 21:25:34 2026] 127.0.0.1:47482 Accepted
+[Thu Apr 16 21:25:34 2026] 127.0.0.1:47494 Accepted
+[Thu Apr 16 21:25:34 2026] 127.0.0.1:47482 Closing
+[Thu Apr 16 21:25:34 2026] 127.0.0.1:47506 Accepted
+[Thu Apr 16 21:25:34 2026] 127.0.0.1:47494 Closing
+[Thu Apr 16 21:25:34 2026] 127.0.0.1:47514 Accepted
+[Thu Apr 16 21:25:34 2026] 127.0.0.1:47506 Closing
+[Thu Apr 16 21:25:34 2026] 127.0.0.1:47514 Closing
+[Thu Apr 16 21:25:34 2026] 127.0.0.1:47516 Accepted
+[Thu Apr 16 21:25:34 2026] 127.0.0.1:47516 Closing
+[Thu Apr 16 21:25:34 2026] 127.0.0.1:47532 Accepted
+[Thu Apr 16 21:25:35 2026] 127.0.0.1:47532 Closing
+[Thu Apr 16 21:25:35 2026] 127.0.0.1:47548 Accepted
+[Thu Apr 16 21:25:35 2026] 127.0.0.1:47548 Closing
+[Thu Apr 16 21:25:35 2026] 127.0.0.1:47554 Accepted
+[Thu Apr 16 21:25:35 2026] 127.0.0.1:47556 Accepted
+[Thu Apr 16 21:25:35 2026] 127.0.0.1:47554 Closing
+[Thu Apr 16 21:25:35 2026] 127.0.0.1:47556 Closing
+[Thu Apr 16 21:25:35 2026] 127.0.0.1:47568 Accepted
+[Thu Apr 16 21:25:35 2026] 127.0.0.1:47568 Closing
+[Thu Apr 16 21:25:35 2026] 127.0.0.1:47578 Accepted
+[Thu Apr 16 21:25:35 2026] 127.0.0.1:47578 Closing
+[Thu Apr 16 21:25:49 2026] 127.0.0.1:57624 Accepted
+[Thu Apr 16 21:25:49 2026] 127.0.0.1:57626 Accepted
+[Thu Apr 16 21:25:49 2026] 127.0.0.1:57624 Closing
+[Thu Apr 16 21:25:49 2026] 127.0.0.1:57626 Closing
+[Thu Apr 16 21:25:49 2026] 127.0.0.1:57638 Accepted
+[Thu Apr 16 21:25:49 2026] 127.0.0.1:57642 Accepted
+[Thu Apr 16 21:25:49 2026] 127.0.0.1:57638 Closing
+[Thu Apr 16 21:25:49 2026] 127.0.0.1:57658 Accepted
+[Thu Apr 16 21:25:49 2026] 127.0.0.1:57642 Closing
+[Thu Apr 16 21:25:49 2026] 127.0.0.1:57674 Accepted
+[Thu Apr 16 21:25:49 2026] 127.0.0.1:57658 Closing
+[Thu Apr 16 21:25:49 2026] 127.0.0.1:57674 Closing
+[Thu Apr 16 21:25:49 2026] 127.0.0.1:57690 Accepted
+[Thu Apr 16 21:25:49 2026] 127.0.0.1:57706 Accepted
+[Thu Apr 16 21:25:49 2026] 127.0.0.1:57690 Closing
+[Thu Apr 16 21:25:49 2026] 127.0.0.1:57706 Closing
+[Thu Apr 16 21:25:49 2026] 127.0.0.1:57718 Accepted
+[Thu Apr 16 21:25:49 2026] 127.0.0.1:57730 Accepted
+[Thu Apr 16 21:25:49 2026] 127.0.0.1:57718 Closing
+[Thu Apr 16 21:25:49 2026] 127.0.0.1:57730 Closing
+[Thu Apr 16 21:25:49 2026] 127.0.0.1:57740 Accepted
+[Thu Apr 16 21:25:49 2026] 127.0.0.1:57740 Closing
+[Thu Apr 16 21:25:49 2026] 127.0.0.1:57754 Accepted
+[Thu Apr 16 21:25:49 2026] 127.0.0.1:57754 Closing
+[Thu Apr 16 21:25:49 2026] 127.0.0.1:57768 Accepted
+[Thu Apr 16 21:25:49 2026] 127.0.0.1:57770 Accepted
+[Thu Apr 16 21:25:49 2026] 127.0.0.1:57768 Closing
+[Thu Apr 16 21:25:49 2026] 127.0.0.1:57780 Accepted
+[Thu Apr 16 21:25:49 2026] 127.0.0.1:57770 Closing
+[Thu Apr 16 21:25:49 2026] 127.0.0.1:57788 Accepted
+[Thu Apr 16 21:25:49 2026] 127.0.0.1:57780 Closing
+[Thu Apr 16 21:25:49 2026] 127.0.0.1:57798 Accepted
+[Thu Apr 16 21:25:49 2026] 127.0.0.1:57788 Closing
+[Thu Apr 16 21:25:49 2026] 127.0.0.1:57798 Closing
+[Thu Apr 16 21:25:49 2026] 127.0.0.1:57810 Accepted
+[Thu Apr 16 21:25:49 2026] 127.0.0.1:57810 Closing
+[Thu Apr 16 21:25:49 2026] 127.0.0.1:57820 Accepted
+[Thu Apr 16 21:25:49 2026] 127.0.0.1:57834 Accepted
+[Thu Apr 16 21:25:49 2026] 127.0.0.1:57820 Closing
+[Thu Apr 16 21:25:49 2026] 127.0.0.1:57834 Closing
+[Thu Apr 16 21:25:49 2026] 127.0.0.1:57838 Accepted
+[Thu Apr 16 21:25:49 2026] 127.0.0.1:57838 Closing
+[2J[3J[HCompiling...
+[2J[3J[H[32mCompiled successfully![39m
+
+You can now view [1mchain-iq-frontend[22m in the browser.
+
+  [1mLocal:[22m            http://localhost:[1m5000[22m
+  [1mOn Your Network:[22m  http://172.24.0.2:[1m5000[22m
+
+Note that the development build is not optimized.
+To create a production build, use [36mnpm run build[39m.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[H[32mCompiled successfully![39m
+
+You can now view [1mchain-iq-frontend[22m in the browser.
+
+  [1mLocal:[22m            http://localhost:[1m5000[22m
+  [1mOn Your Network:[22m  http://172.24.0.2:[1m5000[22m
+
+Note that the development build is not optimized.
+To create a production build, use [36mnpm run build[39m.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[H[32mCompiled successfully![39m
+
+You can now view [1mchain-iq-frontend[22m in the browser.
+
+  [1mLocal:[22m            http://localhost:[1m5000[22m
+  [1mOn Your Network:[22m  http://172.24.0.2:[1m5000[22m
+
+Note that the development build is not optimized.
+To create a production build, use [36mnpm run build[39m.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[Thu Apr 16 21:45:00 2026] 127.0.0.1:46418 Accepted
+[Thu Apr 16 21:45:00 2026] 127.0.0.1:46418 Closing
+[Thu Apr 16 21:45:00 2026] 127.0.0.1:46434 Accepted
+[Thu Apr 16 21:45:00 2026] 127.0.0.1:46434 Closing
+[Thu Apr 16 21:45:00 2026] 127.0.0.1:46438 Accepted
+[Thu Apr 16 21:45:00 2026] 127.0.0.1:46438 Closing
+[Thu Apr 16 21:45:00 2026] 127.0.0.1:46446 Accepted
+[Thu Apr 16 21:45:00 2026] 127.0.0.1:46446 Closing
+[Thu Apr 16 21:45:00 2026] 127.0.0.1:46452 Accepted
+[Thu Apr 16 21:45:00 2026] 127.0.0.1:46452 Closing
+[Thu Apr 16 21:45:00 2026] 127.0.0.1:46454 Accepted
+[Thu Apr 16 21:45:00 2026] 127.0.0.1:46454 Closing
+[Thu Apr 16 21:45:00 2026] 127.0.0.1:46462 Accepted
+[Thu Apr 16 21:45:00 2026] 127.0.0.1:46462 Closing
+[Thu Apr 16 21:45:00 2026] 127.0.0.1:46474 Accepted
+[Thu Apr 16 21:45:00 2026] 127.0.0.1:46474 Closing
+[Thu Apr 16 21:45:01 2026] 127.0.0.1:46484 Accepted
+[Thu Apr 16 21:45:01 2026] 127.0.0.1:46484 Closing
+[Thu Apr 16 21:45:01 2026] 127.0.0.1:46494 Accepted
+[Thu Apr 16 21:45:01 2026] 127.0.0.1:46494 Closing
+[Thu Apr 16 21:45:01 2026] 127.0.0.1:46496 Accepted
+[Thu Apr 16 21:45:01 2026] 127.0.0.1:46496 Closing
+[Thu Apr 16 21:45:01 2026] 127.0.0.1:46508 Accepted
+[Thu Apr 16 21:45:01 2026] 127.0.0.1:46514 Accepted
+[Thu Apr 16 21:45:01 2026] 127.0.0.1:46508 Closing
+[Thu Apr 16 21:45:01 2026] 127.0.0.1:46514 Closing
+[2J[3J[HCompiling...
+[2J[3J[H[32mCompiled successfully![39m
+
+You can now view [1mchain-iq-frontend[22m in the browser.
+
+  [1mLocal:[22m            http://localhost:[1m5000[22m
+  [1mOn Your Network:[22m  http://172.24.0.2:[1m5000[22m
+
+Note that the development build is not optimized.
+To create a production build, use [36mnpm run build[39m.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[H[32mCompiled successfully![39m
+
+You can now view [1mchain-iq-frontend[22m in the browser.
+
+  [1mLocal:[22m            http://localhost:[1m5000[22m
+  [1mOn Your Network:[22m  http://172.24.0.2:[1m5000[22m
+
+Note that the development build is not optimized.
+To create a production build, use [36mnpm run build[39m.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[H[32mCompiled successfully![39m
+
+You can now view [1mchain-iq-frontend[22m in the browser.
+
+  [1mLocal:[22m            http://localhost:[1m5000[22m
+  [1mOn Your Network:[22m  http://172.24.0.2:[1m5000[22m
+
+Note that the development build is not optimized.
+To create a production build, use [36mnpm run build[39m.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[H[32mCompiled successfully![39m
+
+You can now view [1mchain-iq-frontend[22m in the browser.
+
+  [1mLocal:[22m            http://localhost:[1m5000[22m
+  [1mOn Your Network:[22m  http://172.24.0.2:[1m5000[22m
+
+Note that the development build is not optimized.
+To create a production build, use [36mnpm run build[39m.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[H[32mCompiled successfully![39m
+
+You can now view [1mchain-iq-frontend[22m in the browser.
+
+  [1mLocal:[22m            http://localhost:[1m5000[22m
+  [1mOn Your Network:[22m  http://172.24.0.2:[1m5000[22m
+
+Note that the development build is not optimized.
+To create a production build, use [36mnpm run build[39m.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[H[32mCompiled successfully![39m
+
+You can now view [1mchain-iq-frontend[22m in the browser.
+
+  [1mLocal:[22m            http://localhost:[1m5000[22m
+  [1mOn Your Network:[22m  http://172.24.0.2:[1m5000[22m
+
+Note that the development build is not optimized.
+To create a production build, use [36mnpm run build[39m.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[H[32mCompiled successfully![39m
+
+You can now view [1mchain-iq-frontend[22m in the browser.
+
+  [1mLocal:[22m            http://localhost:[1m5000[22m
+  [1mOn Your Network:[22m  http://172.24.0.2:[1m5000[22m
+
+Note that the development build is not optimized.
+To create a production build, use [36mnpm run build[39m.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[Thu Apr 16 21:46:18 2026] 127.0.0.1:38832 Accepted
+[Thu Apr 16 21:46:18 2026] 127.0.0.1:38840 Accepted
+[Thu Apr 16 21:46:18 2026] 127.0.0.1:38832 Closing
+[Thu Apr 16 21:46:18 2026] 127.0.0.1:38840 Closing
+[Thu Apr 16 21:46:18 2026] 127.0.0.1:38846 Accepted
+[Thu Apr 16 21:46:18 2026] 127.0.0.1:38856 Accepted
+[Thu Apr 16 21:46:18 2026] 127.0.0.1:38846 Closing
+[Thu Apr 16 21:46:18 2026] 127.0.0.1:38872 Accepted
+[Thu Apr 16 21:46:18 2026] 127.0.0.1:38856 Closing
+[Thu Apr 16 21:46:18 2026] 127.0.0.1:38884 Accepted
+[Thu Apr 16 21:46:18 2026] 127.0.0.1:38872 Closing
+[Thu Apr 16 21:46:18 2026] 127.0.0.1:38884 Closing
+[Thu Apr 16 21:46:18 2026] 127.0.0.1:38892 Accepted
+[Thu Apr 16 21:46:18 2026] 127.0.0.1:38892 Closing
+[Thu Apr 16 21:46:18 2026] 127.0.0.1:38896 Accepted
+[Thu Apr 16 21:46:18 2026] 127.0.0.1:38896 Closing
+[Thu Apr 16 21:46:18 2026] 127.0.0.1:38908 Accepted
+[Thu Apr 16 21:46:18 2026] 127.0.0.1:38918 Accepted
+[Thu Apr 16 21:46:18 2026] 127.0.0.1:38908 Closing
+[Thu Apr 16 21:46:18 2026] 127.0.0.1:38918 Closing
+[Thu Apr 16 21:46:18 2026] 127.0.0.1:38932 Accepted
+[Thu Apr 16 21:46:18 2026] 127.0.0.1:38938 Accepted
+[Thu Apr 16 21:46:18 2026] 127.0.0.1:38932 Closing
+[Thu Apr 16 21:46:18 2026] 127.0.0.1:38938 Closing
+[Thu Apr 16 21:46:18 2026] 127.0.0.1:38948 Accepted
+[Thu Apr 16 21:46:18 2026] 127.0.0.1:38948 Closing
+[Thu Apr 16 21:46:18 2026] 127.0.0.1:38960 Accepted
+[Thu Apr 16 21:46:18 2026] 127.0.0.1:38960 Closing
+[Thu Apr 16 21:46:18 2026] 127.0.0.1:38970 Accepted
+[Thu Apr 16 21:46:18 2026] 127.0.0.1:38978 Accepted
+[Thu Apr 16 21:46:18 2026] 127.0.0.1:38970 Closing
+[Thu Apr 16 21:46:18 2026] 127.0.0.1:38978 Closing
+[Thu Apr 16 21:46:18 2026] 127.0.0.1:38980 Accepted
+[Thu Apr 16 21:46:18 2026] 127.0.0.1:38980 Closing
+[Thu Apr 16 21:46:18 2026] 127.0.0.1:38992 Accepted
+[Thu Apr 16 21:46:18 2026] 127.0.0.1:38992 Closing
+[Thu Apr 16 21:46:18 2026] 127.0.0.1:38994 Accepted
+[Thu Apr 16 21:46:18 2026] 127.0.0.1:38994 Closing
+[Thu Apr 16 21:46:18 2026] 127.0.0.1:39010 Accepted
+[Thu Apr 16 21:46:18 2026] 127.0.0.1:39010 Closing
+[Thu Apr 16 21:46:18 2026] 127.0.0.1:39020 Accepted
+[Thu Apr 16 21:46:18 2026] 127.0.0.1:39020 Closing
+[2J[3J[HCompiling...
+[2J[3J[H[32mCompiled successfully![39m
+
+You can now view [1mchain-iq-frontend[22m in the browser.
+
+  [1mLocal:[22m            http://localhost:[1m5000[22m
+  [1mOn Your Network:[22m  http://172.24.0.2:[1m5000[22m
+
+Note that the development build is not optimized.
+To create a production build, use [36mnpm run build[39m.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[H[32mCompiled successfully![39m
+
+You can now view [1mchain-iq-frontend[22m in the browser.
+
+  [1mLocal:[22m            http://localhost:[1m5000[22m
+  [1mOn Your Network:[22m  http://172.24.0.2:[1m5000[22m
+
+Note that the development build is not optimized.
+To create a production build, use [36mnpm run build[39m.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[H[32mCompiled successfully![39m
+
+You can now view [1mchain-iq-frontend[22m in the browser.
+
+  [1mLocal:[22m            http://localhost:[1m5000[22m
+  [1mOn Your Network:[22m  http://172.24.0.2:[1m5000[22m
+
+Note that the development build is not optimized.
+To create a production build, use [36mnpm run build[39m.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[H[32mCompiled successfully![39m
+
+You can now view [1mchain-iq-frontend[22m in the browser.
+
+  [1mLocal:[22m            http://localhost:[1m5000[22m
+  [1mOn Your Network:[22m  http://172.24.0.2:[1m5000[22m
+
+Note that the development build is not optimized.
+To create a production build, use [36mnpm run build[39m.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[H[33mCompiled with warnings.[39m
+[33m[39m
+[eslint] 
+src/admin/App.jsx
+  [1mLine 26:10:[22m    'adminNavItems' is defined but never used                                                                               [33m[4mno-unused-vars[24m[39m
+  [1mLine 319:11:[22m   'status' is assigned a value but never used                                                                             [33m[4mno-unused-vars[24m[39m
+  [1mLine 384:7:[22m    'countByRole' is assigned a value but never used                                                                        [33m[4mno-unused-vars[24m[39m
+  [1mLine 385:7:[22m    'countOnlineByRole' is assigned a value but never used                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 430:10:[22m   'editingField' is assigned a value but never used                                                                       [33m[4mno-unused-vars[24m[39m
+  [1mLine 438:10:[22m   'staffMemberName' is assigned a value but never used                                                                    [33m[4mno-unused-vars[24m[39m
+  [1mLine 1057:31:[22m  'officeLeads' is assigned a value but never used                                                                        [33m[4mno-unused-vars[24m[39m
+  [1mLine 1126:41:[22m  'teamLeads' is assigned a value but never used                                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 1660:10:[22m  'leaderId' is assigned a value but never used                                                                           [33m[4mno-unused-vars[24m[39m
+  [1mLine 1660:20:[22m  'setLeaderId' is assigned a value but never used                                                                        [33m[4mno-unused-vars[24m[39m
+  [1mLine 2227:10:[22m  'reassignFromAgent' is assigned a value but never used                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 2233:10:[22m  'agentViewMode' is assigned a value but never used                                                                      [33m[4mno-unused-vars[24m[39m
+  [1mLine 2233:25:[22m  'setAgentViewMode' is assigned a value but never used                                                                   [33m[4mno-unused-vars[24m[39m
+  [1mLine 2333:6:[22m   React Hook useEffect has a missing dependency: 'performGlobalSearch'. Either include it or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 2515:9:[22m   'handleBulkSetAgentsOnline' is assigned a value but never used                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 2537:5:[22m   Expected a default case                                                                                                 [33m[4mdefault-case[24m[39m
+  [1mLine 2558:9:[22m   'handleBulkAgentAction' is assigned a value but never used                                                              [33m[4mno-unused-vars[24m[39m
+  [1mLine 2564:5:[22m   Expected a default case                                                                                                 [33m[4mdefault-case[24m[39m
+  [1mLine 2612:9:[22m   'handleSetAgentGoal' is assigned a value but never used                                                                 [33m[4mno-unused-vars[24m[39m
+  [1mLine 4372:9:[22m   'firstLead' is assigned a value but never used                                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 4864:6:[22m   React Hook useEffect has a missing dependency: 'lead'. Either include it or remove the dependency array                 [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 4936:9:[22m   'handleSave' is assigned a value but never used                                                                         [33m[4mno-unused-vars[24m[39m
+  [1mLine 5742:20:[22m  'setHasError' is assigned a value but never used                                                                        [33m[4mno-unused-vars[24m[39m
+
+Search for the [4m[33mkeywords[39m[24m to learn more about each warning.
+To ignore, add [36m// eslint-disable-next-line[39m to the line before.
+
+[1m[33mWARNING[39m[22m in [eslint] 
+src/admin/App.jsx
+  [1mLine 26:10:[22m    'adminNavItems' is defined but never used                                                                               [33m[4mno-unused-vars[24m[39m
+  [1mLine 319:11:[22m   'status' is assigned a value but never used                                                                             [33m[4mno-unused-vars[24m[39m
+  [1mLine 384:7:[22m    'countByRole' is assigned a value but never used                                                                        [33m[4mno-unused-vars[24m[39m
+  [1mLine 385:7:[22m    'countOnlineByRole' is assigned a value but never used                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 430:10:[22m   'editingField' is assigned a value but never used                                                                       [33m[4mno-unused-vars[24m[39m
+  [1mLine 438:10:[22m   'staffMemberName' is assigned a value but never used                                                                    [33m[4mno-unused-vars[24m[39m
+  [1mLine 1057:31:[22m  'officeLeads' is assigned a value but never used                                                                        [33m[4mno-unused-vars[24m[39m
+  [1mLine 1126:41:[22m  'teamLeads' is assigned a value but never used                                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 1660:10:[22m  'leaderId' is assigned a value but never used                                                                           [33m[4mno-unused-vars[24m[39m
+  [1mLine 1660:20:[22m  'setLeaderId' is assigned a value but never used                                                                        [33m[4mno-unused-vars[24m[39m
+  [1mLine 2227:10:[22m  'reassignFromAgent' is assigned a value but never used                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 2233:10:[22m  'agentViewMode' is assigned a value but never used                                                                      [33m[4mno-unused-vars[24m[39m
+  [1mLine 2233:25:[22m  'setAgentViewMode' is assigned a value but never used                                                                   [33m[4mno-unused-vars[24m[39m
+  [1mLine 2333:6:[22m   React Hook useEffect has a missing dependency: 'performGlobalSearch'. Either include it or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 2515:9:[22m   'handleBulkSetAgentsOnline' is assigned a value but never used                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 2537:5:[22m   Expected a default case                                                                                                 [33m[4mdefault-case[24m[39m
+  [1mLine 2558:9:[22m   'handleBulkAgentAction' is assigned a value but never used                                                              [33m[4mno-unused-vars[24m[39m
+  [1mLine 2564:5:[22m   Expected a default case                                                                                                 [33m[4mdefault-case[24m[39m
+  [1mLine 2612:9:[22m   'handleSetAgentGoal' is assigned a value but never used                                                                 [33m[4mno-unused-vars[24m[39m
+  [1mLine 4372:9:[22m   'firstLead' is assigned a value but never used                                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 4864:6:[22m   React Hook useEffect has a missing dependency: 'lead'. Either include it or remove the dependency array                 [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 4936:9:[22m   'handleSave' is assigned a value but never used                                                                         [33m[4mno-unused-vars[24m[39m
+  [1mLine 5742:20:[22m  'setHasError' is assigned a value but never used                                                                        [33m[4mno-unused-vars[24m[39m
+
+webpack compiled with [1m[33m1 warning[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[H[33mCompiled with warnings.[39m
+[33m[39m
+[eslint] 
+src/admin/App.jsx
+  [1mLine 26:10:[22m    'adminNavItems' is defined but never used                                                                               [33m[4mno-unused-vars[24m[39m
+  [1mLine 319:11:[22m   'status' is assigned a value but never used                                                                             [33m[4mno-unused-vars[24m[39m
+  [1mLine 384:7:[22m    'countByRole' is assigned a value but never used                                                                        [33m[4mno-unused-vars[24m[39m
+  [1mLine 385:7:[22m    'countOnlineByRole' is assigned a value but never used                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 430:10:[22m   'editingField' is assigned a value but never used                                                                       [33m[4mno-unused-vars[24m[39m
+  [1mLine 438:10:[22m   'staffMemberName' is assigned a value but never used                                                                    [33m[4mno-unused-vars[24m[39m
+  [1mLine 1057:31:[22m  'officeLeads' is assigned a value but never used                                                                        [33m[4mno-unused-vars[24m[39m
+  [1mLine 1126:41:[22m  'teamLeads' is assigned a value but never used                                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 1660:10:[22m  'leaderId' is assigned a value but never used                                                                           [33m[4mno-unused-vars[24m[39m
+  [1mLine 1660:20:[22m  'setLeaderId' is assigned a value but never used                                                                        [33m[4mno-unused-vars[24m[39m
+  [1mLine 2227:10:[22m  'reassignFromAgent' is assigned a value but never used                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 2233:10:[22m  'agentViewMode' is assigned a value but never used                                                                      [33m[4mno-unused-vars[24m[39m
+  [1mLine 2233:25:[22m  'setAgentViewMode' is assigned a value but never used                                                                   [33m[4mno-unused-vars[24m[39m
+  [1mLine 2333:6:[22m   React Hook useEffect has a missing dependency: 'performGlobalSearch'. Either include it or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 2515:9:[22m   'handleBulkSetAgentsOnline' is assigned a value but never used                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 2537:5:[22m   Expected a default case                                                                                                 [33m[4mdefault-case[24m[39m
+  [1mLine 2558:9:[22m   'handleBulkAgentAction' is assigned a value but never used                                                              [33m[4mno-unused-vars[24m[39m
+  [1mLine 2564:5:[22m   Expected a default case                                                                                                 [33m[4mdefault-case[24m[39m
+  [1mLine 2612:9:[22m   'handleSetAgentGoal' is assigned a value but never used                                                                 [33m[4mno-unused-vars[24m[39m
+  [1mLine 4372:9:[22m   'firstLead' is assigned a value but never used                                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 4864:6:[22m   React Hook useEffect has a missing dependency: 'lead'. Either include it or remove the dependency array                 [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 4936:9:[22m   'handleSave' is assigned a value but never used                                                                         [33m[4mno-unused-vars[24m[39m
+  [1mLine 5742:20:[22m  'setHasError' is assigned a value but never used                                                                        [33m[4mno-unused-vars[24m[39m
+
+Search for the [4m[33mkeywords[39m[24m to learn more about each warning.
+To ignore, add [36m// eslint-disable-next-line[39m to the line before.
+
+[1m[33mWARNING[39m[22m in [eslint] 
+src/admin/App.jsx
+  [1mLine 26:10:[22m    'adminNavItems' is defined but never used                                                                               [33m[4mno-unused-vars[24m[39m
+  [1mLine 319:11:[22m   'status' is assigned a value but never used                                                                             [33m[4mno-unused-vars[24m[39m
+  [1mLine 384:7:[22m    'countByRole' is assigned a value but never used                                                                        [33m[4mno-unused-vars[24m[39m
+  [1mLine 385:7:[22m    'countOnlineByRole' is assigned a value but never used                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 430:10:[22m   'editingField' is assigned a value but never used                                                                       [33m[4mno-unused-vars[24m[39m
+  [1mLine 438:10:[22m   'staffMemberName' is assigned a value but never used                                                                    [33m[4mno-unused-vars[24m[39m
+  [1mLine 1057:31:[22m  'officeLeads' is assigned a value but never used                                                                        [33m[4mno-unused-vars[24m[39m
+  [1mLine 1126:41:[22m  'teamLeads' is assigned a value but never used                                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 1660:10:[22m  'leaderId' is assigned a value but never used                                                                           [33m[4mno-unused-vars[24m[39m
+  [1mLine 1660:20:[22m  'setLeaderId' is assigned a value but never used                                                                        [33m[4mno-unused-vars[24m[39m
+  [1mLine 2227:10:[22m  'reassignFromAgent' is assigned a value but never used                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 2233:10:[22m  'agentViewMode' is assigned a value but never used                                                                      [33m[4mno-unused-vars[24m[39m
+  [1mLine 2233:25:[22m  'setAgentViewMode' is assigned a value but never used                                                                   [33m[4mno-unused-vars[24m[39m
+  [1mLine 2333:6:[22m   React Hook useEffect has a missing dependency: 'performGlobalSearch'. Either include it or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 2515:9:[22m   'handleBulkSetAgentsOnline' is assigned a value but never used                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 2537:5:[22m   Expected a default case                                                                                                 [33m[4mdefault-case[24m[39m
+  [1mLine 2558:9:[22m   'handleBulkAgentAction' is assigned a value but never used                                                              [33m[4mno-unused-vars[24m[39m
+  [1mLine 2564:5:[22m   Expected a default case                                                                                                 [33m[4mdefault-case[24m[39m
+  [1mLine 2612:9:[22m   'handleSetAgentGoal' is assigned a value but never used                                                                 [33m[4mno-unused-vars[24m[39m
+  [1mLine 4372:9:[22m   'firstLead' is assigned a value but never used                                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 4864:6:[22m   React Hook useEffect has a missing dependency: 'lead'. Either include it or remove the dependency array                 [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 4936:9:[22m   'handleSave' is assigned a value but never used                                                                         [33m[4mno-unused-vars[24m[39m
+  [1mLine 5742:20:[22m  'setHasError' is assigned a value but never used                                                                        [33m[4mno-unused-vars[24m[39m
+
+webpack compiled with [1m[33m1 warning[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[H[33mCompiled with warnings.[39m
+[33m[39m
+[eslint] 
+src/admin/App.jsx
+  [1mLine 26:10:[22m    'adminNavItems' is defined but never used                                                                               [33m[4mno-unused-vars[24m[39m
+  [1mLine 319:11:[22m   'status' is assigned a value but never used                                                                             [33m[4mno-unused-vars[24m[39m
+  [1mLine 384:7:[22m    'countByRole' is assigned a value but never used                                                                        [33m[4mno-unused-vars[24m[39m
+  [1mLine 385:7:[22m    'countOnlineByRole' is assigned a value but never used                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 430:10:[22m   'editingField' is assigned a value but never used                                                                       [33m[4mno-unused-vars[24m[39m
+  [1mLine 438:10:[22m   'staffMemberName' is assigned a value but never used                                                                    [33m[4mno-unused-vars[24m[39m
+  [1mLine 1057:31:[22m  'officeLeads' is assigned a value but never used                                                                        [33m[4mno-unused-vars[24m[39m
+  [1mLine 1126:41:[22m  'teamLeads' is assigned a value but never used                                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 1660:10:[22m  'leaderId' is assigned a value but never used                                                                           [33m[4mno-unused-vars[24m[39m
+  [1mLine 1660:20:[22m  'setLeaderId' is assigned a value but never used                                                                        [33m[4mno-unused-vars[24m[39m
+  [1mLine 2227:10:[22m  'reassignFromAgent' is assigned a value but never used                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 2233:10:[22m  'agentViewMode' is assigned a value but never used                                                                      [33m[4mno-unused-vars[24m[39m
+  [1mLine 2233:25:[22m  'setAgentViewMode' is assigned a value but never used                                                                   [33m[4mno-unused-vars[24m[39m
+  [1mLine 2333:6:[22m   React Hook useEffect has a missing dependency: 'performGlobalSearch'. Either include it or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 2515:9:[22m   'handleBulkSetAgentsOnline' is assigned a value but never used                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 2537:5:[22m   Expected a default case                                                                                                 [33m[4mdefault-case[24m[39m
+  [1mLine 2558:9:[22m   'handleBulkAgentAction' is assigned a value but never used                                                              [33m[4mno-unused-vars[24m[39m
+  [1mLine 2564:5:[22m   Expected a default case                                                                                                 [33m[4mdefault-case[24m[39m
+  [1mLine 2612:9:[22m   'handleSetAgentGoal' is assigned a value but never used                                                                 [33m[4mno-unused-vars[24m[39m
+  [1mLine 4372:9:[22m   'firstLead' is assigned a value but never used                                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 4864:6:[22m   React Hook useEffect has a missing dependency: 'lead'. Either include it or remove the dependency array                 [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 4936:9:[22m   'handleSave' is assigned a value but never used                                                                         [33m[4mno-unused-vars[24m[39m
+  [1mLine 5742:20:[22m  'setHasError' is assigned a value but never used                                                                        [33m[4mno-unused-vars[24m[39m
+
+Search for the [4m[33mkeywords[39m[24m to learn more about each warning.
+To ignore, add [36m// eslint-disable-next-line[39m to the line before.
+
+[1m[33mWARNING[39m[22m in [eslint] 
+src/admin/App.jsx
+  [1mLine 26:10:[22m    'adminNavItems' is defined but never used                                                                               [33m[4mno-unused-vars[24m[39m
+  [1mLine 319:11:[22m   'status' is assigned a value but never used                                                                             [33m[4mno-unused-vars[24m[39m
+  [1mLine 384:7:[22m    'countByRole' is assigned a value but never used                                                                        [33m[4mno-unused-vars[24m[39m
+  [1mLine 385:7:[22m    'countOnlineByRole' is assigned a value but never used                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 430:10:[22m   'editingField' is assigned a value but never used                                                                       [33m[4mno-unused-vars[24m[39m
+  [1mLine 438:10:[22m   'staffMemberName' is assigned a value but never used                                                                    [33m[4mno-unused-vars[24m[39m
+  [1mLine 1057:31:[22m  'officeLeads' is assigned a value but never used                                                                        [33m[4mno-unused-vars[24m[39m
+  [1mLine 1126:41:[22m  'teamLeads' is assigned a value but never used                                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 1660:10:[22m  'leaderId' is assigned a value but never used                                                                           [33m[4mno-unused-vars[24m[39m
+  [1mLine 1660:20:[22m  'setLeaderId' is assigned a value but never used                                                                        [33m[4mno-unused-vars[24m[39m
+  [1mLine 2227:10:[22m  'reassignFromAgent' is assigned a value but never used                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 2233:10:[22m  'agentViewMode' is assigned a value but never used                                                                      [33m[4mno-unused-vars[24m[39m
+  [1mLine 2233:25:[22m  'setAgentViewMode' is assigned a value but never used                                                                   [33m[4mno-unused-vars[24m[39m
+  [1mLine 2333:6:[22m   React Hook useEffect has a missing dependency: 'performGlobalSearch'. Either include it or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 2515:9:[22m   'handleBulkSetAgentsOnline' is assigned a value but never used                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 2537:5:[22m   Expected a default case                                                                                                 [33m[4mdefault-case[24m[39m
+  [1mLine 2558:9:[22m   'handleBulkAgentAction' is assigned a value but never used                                                              [33m[4mno-unused-vars[24m[39m
+  [1mLine 2564:5:[22m   Expected a default case                                                                                                 [33m[4mdefault-case[24m[39m
+  [1mLine 2612:9:[22m   'handleSetAgentGoal' is assigned a value but never used                                                                 [33m[4mno-unused-vars[24m[39m
+  [1mLine 4372:9:[22m   'firstLead' is assigned a value but never used                                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 4864:6:[22m   React Hook useEffect has a missing dependency: 'lead'. Either include it or remove the dependency array                 [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 4936:9:[22m   'handleSave' is assigned a value but never used                                                                         [33m[4mno-unused-vars[24m[39m
+  [1mLine 5742:20:[22m  'setHasError' is assigned a value but never used                                                                        [33m[4mno-unused-vars[24m[39m
+
+webpack compiled with [1m[33m1 warning[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[H[33mCompiled with warnings.[39m
+[33m[39m
+[eslint] 
+src/admin/App.jsx
+  [1mLine 26:10:[22m    'adminNavItems' is defined but never used                                                                               [33m[4mno-unused-vars[24m[39m
+  [1mLine 319:11:[22m   'status' is assigned a value but never used                                                                             [33m[4mno-unused-vars[24m[39m
+  [1mLine 384:7:[22m    'countByRole' is assigned a value but never used                                                                        [33m[4mno-unused-vars[24m[39m
+  [1mLine 385:7:[22m    'countOnlineByRole' is assigned a value but never used                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 430:10:[22m   'editingField' is assigned a value but never used                                                                       [33m[4mno-unused-vars[24m[39m
+  [1mLine 438:10:[22m   'staffMemberName' is assigned a value but never used                                                                    [33m[4mno-unused-vars[24m[39m
+  [1mLine 1057:31:[22m  'officeLeads' is assigned a value but never used                                                                        [33m[4mno-unused-vars[24m[39m
+  [1mLine 1126:41:[22m  'teamLeads' is assigned a value but never used                                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 1660:10:[22m  'leaderId' is assigned a value but never used                                                                           [33m[4mno-unused-vars[24m[39m
+  [1mLine 1660:20:[22m  'setLeaderId' is assigned a value but never used                                                                        [33m[4mno-unused-vars[24m[39m
+  [1mLine 2227:10:[22m  'reassignFromAgent' is assigned a value but never used                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 2233:10:[22m  'agentViewMode' is assigned a value but never used                                                                      [33m[4mno-unused-vars[24m[39m
+  [1mLine 2233:25:[22m  'setAgentViewMode' is assigned a value but never used                                                                   [33m[4mno-unused-vars[24m[39m
+  [1mLine 2333:6:[22m   React Hook useEffect has a missing dependency: 'performGlobalSearch'. Either include it or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 2515:9:[22m   'handleBulkSetAgentsOnline' is assigned a value but never used                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 2537:5:[22m   Expected a default case                                                                                                 [33m[4mdefault-case[24m[39m
+  [1mLine 2558:9:[22m   'handleBulkAgentAction' is assigned a value but never used                                                              [33m[4mno-unused-vars[24m[39m
+  [1mLine 2564:5:[22m   Expected a default case                                                                                                 [33m[4mdefault-case[24m[39m
+  [1mLine 2612:9:[22m   'handleSetAgentGoal' is assigned a value but never used                                                                 [33m[4mno-unused-vars[24m[39m
+  [1mLine 4372:9:[22m   'firstLead' is assigned a value but never used                                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 4864:6:[22m   React Hook useEffect has a missing dependency: 'lead'. Either include it or remove the dependency array                 [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 4936:9:[22m   'handleSave' is assigned a value but never used                                                                         [33m[4mno-unused-vars[24m[39m
+  [1mLine 5742:20:[22m  'setHasError' is assigned a value but never used                                                                        [33m[4mno-unused-vars[24m[39m
+
+Search for the [4m[33mkeywords[39m[24m to learn more about each warning.
+To ignore, add [36m// eslint-disable-next-line[39m to the line before.
+
+[1m[33mWARNING[39m[22m in [eslint] 
+src/admin/App.jsx
+  [1mLine 26:10:[22m    'adminNavItems' is defined but never used                                                                               [33m[4mno-unused-vars[24m[39m
+  [1mLine 319:11:[22m   'status' is assigned a value but never used                                                                             [33m[4mno-unused-vars[24m[39m
+  [1mLine 384:7:[22m    'countByRole' is assigned a value but never used                                                                        [33m[4mno-unused-vars[24m[39m
+  [1mLine 385:7:[22m    'countOnlineByRole' is assigned a value but never used                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 430:10:[22m   'editingField' is assigned a value but never used                                                                       [33m[4mno-unused-vars[24m[39m
+  [1mLine 438:10:[22m   'staffMemberName' is assigned a value but never used                                                                    [33m[4mno-unused-vars[24m[39m
+  [1mLine 1057:31:[22m  'officeLeads' is assigned a value but never used                                                                        [33m[4mno-unused-vars[24m[39m
+  [1mLine 1126:41:[22m  'teamLeads' is assigned a value but never used                                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 1660:10:[22m  'leaderId' is assigned a value but never used                                                                           [33m[4mno-unused-vars[24m[39m
+  [1mLine 1660:20:[22m  'setLeaderId' is assigned a value but never used                                                                        [33m[4mno-unused-vars[24m[39m
+  [1mLine 2227:10:[22m  'reassignFromAgent' is assigned a value but never used                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 2233:10:[22m  'agentViewMode' is assigned a value but never used                                                                      [33m[4mno-unused-vars[24m[39m
+  [1mLine 2233:25:[22m  'setAgentViewMode' is assigned a value but never used                                                                   [33m[4mno-unused-vars[24m[39m
+  [1mLine 2333:6:[22m   React Hook useEffect has a missing dependency: 'performGlobalSearch'. Either include it or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 2515:9:[22m   'handleBulkSetAgentsOnline' is assigned a value but never used                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 2537:5:[22m   Expected a default case                                                                                                 [33m[4mdefault-case[24m[39m
+  [1mLine 2558:9:[22m   'handleBulkAgentAction' is assigned a value but never used                                                              [33m[4mno-unused-vars[24m[39m
+  [1mLine 2564:5:[22m   Expected a default case                                                                                                 [33m[4mdefault-case[24m[39m
+  [1mLine 2612:9:[22m   'handleSetAgentGoal' is assigned a value but never used                                                                 [33m[4mno-unused-vars[24m[39m
+  [1mLine 4372:9:[22m   'firstLead' is assigned a value but never used                                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 4864:6:[22m   React Hook useEffect has a missing dependency: 'lead'. Either include it or remove the dependency array                 [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 4936:9:[22m   'handleSave' is assigned a value but never used                                                                         [33m[4mno-unused-vars[24m[39m
+  [1mLine 5742:20:[22m  'setHasError' is assigned a value but never used                                                                        [33m[4mno-unused-vars[24m[39m
+
+webpack compiled with [1m[33m1 warning[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[H[33mCompiled with warnings.[39m
+[33m[39m
+[eslint] 
+src/admin/App.jsx
+  [1mLine 26:10:[22m    'adminNavItems' is defined but never used                                                                               [33m[4mno-unused-vars[24m[39m
+  [1mLine 319:11:[22m   'status' is assigned a value but never used                                                                             [33m[4mno-unused-vars[24m[39m
+  [1mLine 384:7:[22m    'countByRole' is assigned a value but never used                                                                        [33m[4mno-unused-vars[24m[39m
+  [1mLine 385:7:[22m    'countOnlineByRole' is assigned a value but never used                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 430:10:[22m   'editingField' is assigned a value but never used                                                                       [33m[4mno-unused-vars[24m[39m
+  [1mLine 438:10:[22m   'staffMemberName' is assigned a value but never used                                                                    [33m[4mno-unused-vars[24m[39m
+  [1mLine 1057:31:[22m  'officeLeads' is assigned a value but never used                                                                        [33m[4mno-unused-vars[24m[39m
+  [1mLine 1126:41:[22m  'teamLeads' is assigned a value but never used                                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 1660:10:[22m  'leaderId' is assigned a value but never used                                                                           [33m[4mno-unused-vars[24m[39m
+  [1mLine 1660:20:[22m  'setLeaderId' is assigned a value but never used                                                                        [33m[4mno-unused-vars[24m[39m
+  [1mLine 2227:10:[22m  'reassignFromAgent' is assigned a value but never used                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 2233:10:[22m  'agentViewMode' is assigned a value but never used                                                                      [33m[4mno-unused-vars[24m[39m
+  [1mLine 2233:25:[22m  'setAgentViewMode' is assigned a value but never used                                                                   [33m[4mno-unused-vars[24m[39m
+  [1mLine 2333:6:[22m   React Hook useEffect has a missing dependency: 'performGlobalSearch'. Either include it or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 2515:9:[22m   'handleBulkSetAgentsOnline' is assigned a value but never used                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 2537:5:[22m   Expected a default case                                                                                                 [33m[4mdefault-case[24m[39m
+  [1mLine 2558:9:[22m   'handleBulkAgentAction' is assigned a value but never used                                                              [33m[4mno-unused-vars[24m[39m
+  [1mLine 2564:5:[22m   Expected a default case                                                                                                 [33m[4mdefault-case[24m[39m
+  [1mLine 2612:9:[22m   'handleSetAgentGoal' is assigned a value but never used                                                                 [33m[4mno-unused-vars[24m[39m
+  [1mLine 4372:9:[22m   'firstLead' is assigned a value but never used                                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 4864:6:[22m   React Hook useEffect has a missing dependency: 'lead'. Either include it or remove the dependency array                 [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 4936:9:[22m   'handleSave' is assigned a value but never used                                                                         [33m[4mno-unused-vars[24m[39m
+  [1mLine 5742:20:[22m  'setHasError' is assigned a value but never used                                                                        [33m[4mno-unused-vars[24m[39m
+
+Search for the [4m[33mkeywords[39m[24m to learn more about each warning.
+To ignore, add [36m// eslint-disable-next-line[39m to the line before.
+
+[1m[33mWARNING[39m[22m in [eslint] 
+src/admin/App.jsx
+  [1mLine 26:10:[22m    'adminNavItems' is defined but never used                                                                               [33m[4mno-unused-vars[24m[39m
+  [1mLine 319:11:[22m   'status' is assigned a value but never used                                                                             [33m[4mno-unused-vars[24m[39m
+  [1mLine 384:7:[22m    'countByRole' is assigned a value but never used                                                                        [33m[4mno-unused-vars[24m[39m
+  [1mLine 385:7:[22m    'countOnlineByRole' is assigned a value but never used                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 430:10:[22m   'editingField' is assigned a value but never used                                                                       [33m[4mno-unused-vars[24m[39m
+  [1mLine 438:10:[22m   'staffMemberName' is assigned a value but never used                                                                    [33m[4mno-unused-vars[24m[39m
+  [1mLine 1057:31:[22m  'officeLeads' is assigned a value but never used                                                                        [33m[4mno-unused-vars[24m[39m
+  [1mLine 1126:41:[22m  'teamLeads' is assigned a value but never used                                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 1660:10:[22m  'leaderId' is assigned a value but never used                                                                           [33m[4mno-unused-vars[24m[39m
+  [1mLine 1660:20:[22m  'setLeaderId' is assigned a value but never used                                                                        [33m[4mno-unused-vars[24m[39m
+  [1mLine 2227:10:[22m  'reassignFromAgent' is assigned a value but never used                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 2233:10:[22m  'agentViewMode' is assigned a value but never used                                                                      [33m[4mno-unused-vars[24m[39m
+  [1mLine 2233:25:[22m  'setAgentViewMode' is assigned a value but never used                                                                   [33m[4mno-unused-vars[24m[39m
+  [1mLine 2333:6:[22m   React Hook useEffect has a missing dependency: 'performGlobalSearch'. Either include it or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 2515:9:[22m   'handleBulkSetAgentsOnline' is assigned a value but never used                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 2537:5:[22m   Expected a default case                                                                                                 [33m[4mdefault-case[24m[39m
+  [1mLine 2558:9:[22m   'handleBulkAgentAction' is assigned a value but never used                                                              [33m[4mno-unused-vars[24m[39m
+  [1mLine 2564:5:[22m   Expected a default case                                                                                                 [33m[4mdefault-case[24m[39m
+  [1mLine 2612:9:[22m   'handleSetAgentGoal' is assigned a value but never used                                                                 [33m[4mno-unused-vars[24m[39m
+  [1mLine 4372:9:[22m   'firstLead' is assigned a value but never used                                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 4864:6:[22m   React Hook useEffect has a missing dependency: 'lead'. Either include it or remove the dependency array                 [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 4936:9:[22m   'handleSave' is assigned a value but never used                                                                         [33m[4mno-unused-vars[24m[39m
+  [1mLine 5742:20:[22m  'setHasError' is assigned a value but never used                                                                        [33m[4mno-unused-vars[24m[39m
+
+webpack compiled with [1m[33m1 warning[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[H[33mCompiled with warnings.[39m
+[33m[39m
+[eslint] 
+src/admin/App.jsx
+  [1mLine 26:10:[22m    'adminNavItems' is defined but never used                                                                               [33m[4mno-unused-vars[24m[39m
+  [1mLine 319:11:[22m   'status' is assigned a value but never used                                                                             [33m[4mno-unused-vars[24m[39m
+  [1mLine 384:7:[22m    'countByRole' is assigned a value but never used                                                                        [33m[4mno-unused-vars[24m[39m
+  [1mLine 385:7:[22m    'countOnlineByRole' is assigned a value but never used                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 430:10:[22m   'editingField' is assigned a value but never used                                                                       [33m[4mno-unused-vars[24m[39m
+  [1mLine 438:10:[22m   'staffMemberName' is assigned a value but never used                                                                    [33m[4mno-unused-vars[24m[39m
+  [1mLine 1057:31:[22m  'officeLeads' is assigned a value but never used                                                                        [33m[4mno-unused-vars[24m[39m
+  [1mLine 1126:41:[22m  'teamLeads' is assigned a value but never used                                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 1660:10:[22m  'leaderId' is assigned a value but never used                                                                           [33m[4mno-unused-vars[24m[39m
+  [1mLine 1660:20:[22m  'setLeaderId' is assigned a value but never used                                                                        [33m[4mno-unused-vars[24m[39m
+  [1mLine 2227:10:[22m  'reassignFromAgent' is assigned a value but never used                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 2233:10:[22m  'agentViewMode' is assigned a value but never used                                                                      [33m[4mno-unused-vars[24m[39m
+  [1mLine 2233:25:[22m  'setAgentViewMode' is assigned a value but never used                                                                   [33m[4mno-unused-vars[24m[39m
+  [1mLine 2333:6:[22m   React Hook useEffect has a missing dependency: 'performGlobalSearch'. Either include it or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 2515:9:[22m   'handleBulkSetAgentsOnline' is assigned a value but never used                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 2537:5:[22m   Expected a default case                                                                                                 [33m[4mdefault-case[24m[39m
+  [1mLine 2558:9:[22m   'handleBulkAgentAction' is assigned a value but never used                                                              [33m[4mno-unused-vars[24m[39m
+  [1mLine 2564:5:[22m   Expected a default case                                                                                                 [33m[4mdefault-case[24m[39m
+  [1mLine 2612:9:[22m   'handleSetAgentGoal' is assigned a value but never used                                                                 [33m[4mno-unused-vars[24m[39m
+  [1mLine 4372:9:[22m   'firstLead' is assigned a value but never used                                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 4864:6:[22m   React Hook useEffect has a missing dependency: 'lead'. Either include it or remove the dependency array                 [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 4936:9:[22m   'handleSave' is assigned a value but never used                                                                         [33m[4mno-unused-vars[24m[39m
+  [1mLine 5742:20:[22m  'setHasError' is assigned a value but never used                                                                        [33m[4mno-unused-vars[24m[39m
+
+Search for the [4m[33mkeywords[39m[24m to learn more about each warning.
+To ignore, add [36m// eslint-disable-next-line[39m to the line before.
+
+[1m[33mWARNING[39m[22m in [eslint] 
+src/admin/App.jsx
+  [1mLine 26:10:[22m    'adminNavItems' is defined but never used                                                                               [33m[4mno-unused-vars[24m[39m
+  [1mLine 319:11:[22m   'status' is assigned a value but never used                                                                             [33m[4mno-unused-vars[24m[39m
+  [1mLine 384:7:[22m    'countByRole' is assigned a value but never used                                                                        [33m[4mno-unused-vars[24m[39m
+  [1mLine 385:7:[22m    'countOnlineByRole' is assigned a value but never used                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 430:10:[22m   'editingField' is assigned a value but never used                                                                       [33m[4mno-unused-vars[24m[39m
+  [1mLine 438:10:[22m   'staffMemberName' is assigned a value but never used                                                                    [33m[4mno-unused-vars[24m[39m
+  [1mLine 1057:31:[22m  'officeLeads' is assigned a value but never used                                                                        [33m[4mno-unused-vars[24m[39m
+  [1mLine 1126:41:[22m  'teamLeads' is assigned a value but never used                                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 1660:10:[22m  'leaderId' is assigned a value but never used                                                                           [33m[4mno-unused-vars[24m[39m
+  [1mLine 1660:20:[22m  'setLeaderId' is assigned a value but never used                                                                        [33m[4mno-unused-vars[24m[39m
+  [1mLine 2227:10:[22m  'reassignFromAgent' is assigned a value but never used                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 2233:10:[22m  'agentViewMode' is assigned a value but never used                                                                      [33m[4mno-unused-vars[24m[39m
+  [1mLine 2233:25:[22m  'setAgentViewMode' is assigned a value but never used                                                                   [33m[4mno-unused-vars[24m[39m
+  [1mLine 2333:6:[22m   React Hook useEffect has a missing dependency: 'performGlobalSearch'. Either include it or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 2515:9:[22m   'handleBulkSetAgentsOnline' is assigned a value but never used                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 2537:5:[22m   Expected a default case                                                                                                 [33m[4mdefault-case[24m[39m
+  [1mLine 2558:9:[22m   'handleBulkAgentAction' is assigned a value but never used                                                              [33m[4mno-unused-vars[24m[39m
+  [1mLine 2564:5:[22m   Expected a default case                                                                                                 [33m[4mdefault-case[24m[39m
+  [1mLine 2612:9:[22m   'handleSetAgentGoal' is assigned a value but never used                                                                 [33m[4mno-unused-vars[24m[39m
+  [1mLine 4372:9:[22m   'firstLead' is assigned a value but never used                                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 4864:6:[22m   React Hook useEffect has a missing dependency: 'lead'. Either include it or remove the dependency array                 [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 4936:9:[22m   'handleSave' is assigned a value but never used                                                                         [33m[4mno-unused-vars[24m[39m
+  [1mLine 5742:20:[22m  'setHasError' is assigned a value but never used                                                                        [33m[4mno-unused-vars[24m[39m
+
+webpack compiled with [1m[33m1 warning[39m[22m

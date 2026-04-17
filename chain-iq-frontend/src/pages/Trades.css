@@ -1,0 +1,816 @@
+/* ───── Binance Futures Layout ───── */
+
+.bn-trades-page {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  height: 100%;
+  min-height: 0;
+  background: #0B0E11;
+  color: #EAECEF;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-size: 12px;
+  overflow: hidden;
+}
+
+/* ── Top Stats Bar ── */
+.bn-topbar {
+  display: flex;
+  align-items: center;
+  gap: 0;
+  height: 52px;
+  min-height: 52px;
+  background: #1E2026;
+  border-bottom: 1px solid #2B3139;
+  padding: 0 12px;
+  overflow-x: auto;
+  flex-shrink: 0;
+}
+
+.bn-pair-info {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding-right: 16px;
+  border-right: 1px solid #2B3139;
+  flex-shrink: 0;
+}
+
+.bn-pair-icon {
+  width: 20px;
+  height: 20px;
+}
+
+.bn-pair-name {
+  font-size: 16px;
+  font-weight: 700;
+  color: #EAECEF;
+  white-space: nowrap;
+}
+
+.bn-pair-type {
+  font-size: 11px;
+  color: #848E9C;
+  background: #2B3139;
+  padding: 1px 5px;
+  border-radius: 2px;
+}
+
+.bn-price-block {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 0 16px;
+  border-right: 1px solid #2B3139;
+  flex-shrink: 0;
+}
+
+.bn-price-main {
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.bn-price-sub {
+  font-size: 11px;
+}
+
+.bn-stats-bar {
+  display: flex;
+  align-items: center;
+  gap: 0;
+  padding-left: 8px;
+  overflow-x: auto;
+  flex: 1;
+}
+
+.bn-stat {
+  display: flex;
+  flex-direction: column;
+  padding: 0 14px;
+  flex-shrink: 0;
+}
+
+.bn-stat-label {
+  font-size: 11px;
+  color: #848E9C;
+  white-space: nowrap;
+}
+
+.bn-stat-value {
+  font-size: 12px;
+  font-weight: 500;
+  color: #EAECEF;
+  white-space: nowrap;
+  margin-top: 2px;
+}
+
+/* ── Main 3-Column Layout ── */
+.bn-main-layout {
+  display: flex;
+  flex: 1;
+  align-items: stretch;
+  overflow: hidden;
+  gap: 0;
+  min-width: 0;
+  flex-wrap: wrap;
+}
+
+/* ── Left Panel (Order Book / Trades) ── */
+.bn-left-panel {
+  width: 220px;
+  min-width: 0;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  border-right: 1px solid #2B3139;
+  overflow: hidden;
+}
+
+/* ── Center Panel (Chart + Bottom) ── */
+.bn-center-panel {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+/* ── Right Panel (Order Form + Account) ── */
+.bn-right-panel {
+  width: 280px;
+  min-width: 0;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  border-left: 1px solid #2B3139;
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+
+/* ── Generic Panel ── */
+.bn-panel {
+  background: #1E2026;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+}
+
+.bn-main-layout,
+.bn-left-panel,
+.bn-center-panel,
+.bn-right-panel {
+  min-width: 0;
+}
+
+.bn-order-type-tabs,
+.bn-leverage-bar,
+.bn-action-btns,
+.bn-tp-sl-row,
+.bn-account-actions {
+  flex-wrap: wrap;
+}
+
+.bn-action-btns > button,
+.bn-account-actions > button {
+  min-width: 0;
+}
+
+/* ── Order Book Panel ── */
+.bn-orderbook-panel {
+  flex: 1;
+  overflow: hidden;
+}
+
+.bn-panel-tabs {
+  display: flex;
+  border-bottom: 1px solid #2B3139;
+  flex-shrink: 0;
+}
+
+.bn-tab {
+  flex: 1;
+  padding: 8px 4px;
+  background: transparent;
+  border: none;
+  border-bottom: 2px solid transparent;
+  color: #848E9C;
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: color 0.15s, border-color 0.15s;
+}
+
+.bn-tab.active {
+  color: #F0B90B;
+  border-bottom-color: #F0B90B;
+}
+
+.bn-tab:hover:not(.active) {
+  color: #EAECEF;
+}
+
+.bn-ob-content {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  overflow: hidden;
+  min-height: 0;
+}
+
+.bn-ob-header {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  padding: 4px 8px;
+  color: #848E9C;
+  font-size: 11px;
+  border-bottom: 1px solid #2B3139;
+  flex-shrink: 0;
+}
+
+.bn-ob-header span:not(:first-child),
+.bn-ob-row span:not(:first-child) {
+  text-align: right;
+}
+
+.bn-ob-asks,
+.bn-ob-bids,
+.bn-trades-list {
+  overflow-y: auto;
+  flex: 1;
+  min-height: 0;
+}
+
+.bn-ob-asks {
+  display: flex;
+  flex-direction: column;
+}
+
+.bn-ob-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  padding: 2px 8px;
+  position: relative;
+  cursor: pointer;
+  font-size: 11.5px;
+}
+
+.bn-ob-row::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  right: 0;
+  height: 100%;
+  width: var(--depth, 0%);
+  opacity: 0.12;
+  pointer-events: none;
+}
+
+.ask-row::before {
+  background: #F6465D;
+}
+
+.bid-row::before {
+  background: #0ECB81;
+}
+
+.bn-ob-row:hover {
+  background: rgba(255,255,255,0.04);
+}
+
+.bn-ob-mid {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 5px 8px;
+  background: #2B3139;
+  border-top: 1px solid #363C45;
+  border-bottom: 1px solid #363C45;
+  flex-shrink: 0;
+}
+
+.bn-mid-price {
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.bn-mid-sub {
+  font-size: 11px;
+  color: #848E9C;
+}
+
+.bn-trade-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  padding: 3px 8px;
+  font-size: 11.5px;
+}
+
+.bn-trade-row span:not(:first-child) {
+  text-align: right;
+}
+
+.bn-trade-row:hover {
+  background: rgba(255,255,255,0.03);
+}
+
+/* ── Chart Panel ── */
+.bn-chart-panel {
+  flex: 1;
+  overflow: hidden;
+  border-bottom: 1px solid #2B3139;
+}
+
+.bn-chart-tabs-bar {
+  display: flex;
+  align-items: center;
+  gap: 0;
+  padding: 0 8px;
+  background: #1E2026;
+  border-bottom: 1px solid #2B3139;
+  height: 38px;
+  flex-shrink: 0;
+  overflow-x: auto;
+}
+
+.bn-chart-tab {
+  background: transparent;
+  border: none;
+  border-bottom: 2px solid transparent;
+  color: #848E9C;
+  font-size: 13px;
+  font-weight: 500;
+  padding: 0 10px;
+  height: 100%;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: color 0.15s, border-color 0.15s;
+}
+
+.bn-chart-tab.active {
+  color: #EAECEF;
+  border-bottom-color: #F0B90B;
+}
+
+.bn-chart-tab:hover:not(.active) {
+  color: #EAECEF;
+}
+
+.bn-chart-tabs-sep {
+  width: 1px;
+  height: 16px;
+  background: #2B3139;
+  margin: 0 8px;
+  flex-shrink: 0;
+}
+
+.bn-tf-btn {
+  background: transparent;
+  border: none;
+  color: #848E9C;
+  font-size: 12px;
+  font-weight: 500;
+  padding: 4px 8px;
+  border-radius: 3px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background 0.15s, color 0.15s;
+}
+
+.bn-tf-btn:hover {
+  background: #2B3139;
+  color: #EAECEF;
+}
+
+.bn-chart-container {
+  flex: 1;
+  min-height: 0;
+  width: 100%;
+  background: #0B0E11;
+  overflow: hidden;
+}
+
+/* ── Bottom Positions Panel ── */
+.bn-bottom-positions-panel {
+  height: 180px;
+  min-height: 180px;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.bn-bottom-tabs {
+  display: flex;
+  gap: 0;
+  border-bottom: 1px solid #2B3139;
+  overflow-x: auto;
+  flex-shrink: 0;
+}
+
+.bn-bottom-tab {
+  background: transparent;
+  border: none;
+  border-bottom: 2px solid transparent;
+  color: #848E9C;
+  font-size: 12px;
+  font-weight: 500;
+  padding: 8px 14px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: color 0.15s, border-color 0.15s;
+}
+
+.bn-bottom-tab.active {
+  color: #EAECEF;
+  border-bottom-color: #F0B90B;
+}
+
+.bn-bottom-tab:hover:not(.active) {
+  color: #EAECEF;
+}
+
+.bn-positions-empty {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ── Order Form Panel ── */
+.bn-order-form-panel {
+  padding: 12px;
+  border-bottom: 1px solid #2B3139;
+}
+
+.bn-leverage-bar {
+  display: flex;
+  gap: 6px;
+  margin-bottom: 10px;
+}
+
+.bn-leverage-btn {
+  background: #2B3139;
+  border: none;
+  border-radius: 3px;
+  color: #EAECEF;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 5px 10px;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.bn-leverage-btn:hover {
+  background: #363C45;
+}
+
+.bn-leverage-active {
+  background: #2B3139;
+  color: #F0B90B;
+}
+
+.bn-order-type-tabs {
+  display: flex;
+  gap: 0;
+  margin-bottom: 10px;
+  border-bottom: 1px solid #2B3139;
+}
+
+.bn-ot-tab {
+  background: transparent;
+  border: none;
+  border-bottom: 2px solid transparent;
+  color: #848E9C;
+  font-size: 12px;
+  font-weight: 500;
+  padding: 6px 10px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: color 0.15s, border-color 0.15s;
+}
+
+.bn-ot-tab.active {
+  color: #EAECEF;
+  border-bottom-color: #F0B90B;
+}
+
+.bn-ot-tab:hover:not(.active) {
+  color: #EAECEF;
+}
+
+.bn-form-section {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.bn-avail-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  margin-bottom: 2px;
+}
+
+.bn-input-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+  background: #2B3139;
+  border: 1px solid #363C45;
+  border-radius: 3px;
+  overflow: hidden;
+  height: 40px;
+}
+
+.bn-input-wrap:focus-within {
+  border-color: #F0B90B;
+}
+
+.bn-input-label {
+  font-size: 11px;
+  color: #848E9C;
+  padding: 0 8px;
+  white-space: nowrap;
+  flex-shrink: 0;
+  border-right: 1px solid #363C45;
+  height: 100%;
+  display: flex;
+  align-items: center;
+}
+
+.bn-input {
+  flex: 1;
+  background: transparent;
+  border: none;
+  color: #EAECEF;
+  font-size: 13px;
+  padding: 0 8px;
+  outline: none;
+  min-width: 0;
+  height: 100%;
+}
+
+.bn-input::placeholder {
+  color: #848E9C;
+}
+
+.bn-input::-webkit-inner-spin-button,
+.bn-input::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.bn-input-suffix {
+  font-size: 11px;
+  color: #848E9C;
+  padding: 0 8px;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.bn-bbo-btn {
+  background: #363C45;
+  border: none;
+  border-left: 1px solid #454C57;
+  color: #EAECEF;
+  font-size: 11px;
+  font-weight: 600;
+  padding: 0 8px;
+  cursor: pointer;
+  height: 100%;
+  transition: background 0.15s;
+}
+
+.bn-bbo-btn:hover {
+  background: #454C57;
+}
+
+/* Slider */
+.bn-slider-wrap {
+  padding: 4px 0;
+}
+
+.bn-slider-track {
+  position: relative;
+  padding-bottom: 20px;
+}
+
+.bn-slider {
+  width: 100%;
+  height: 4px;
+  accent-color: #F0B90B;
+  cursor: pointer;
+}
+
+.bn-slider-dots {
+  display: flex;
+  justify-content: space-between;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+}
+
+.bn-slider-dot {
+  background: transparent;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+}
+
+.bn-slider-dot::before {
+  content: '';
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #363C45;
+  border: 1.5px solid #848E9C;
+  display: block;
+}
+
+.bn-slider-dot.active::before {
+  background: #F0B90B;
+  border-color: #F0B90B;
+}
+
+.bn-slider-pct {
+  font-size: 10px;
+  color: #848E9C;
+}
+
+/* Buy/Sell buttons */
+.bn-action-btns {
+  display: flex;
+  gap: 6px;
+}
+
+.bn-buy-btn,
+.bn-sell-btn {
+  flex: 1;
+  padding: 10px 8px;
+  border: none;
+  border-radius: 3px;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: opacity 0.15s;
+}
+
+.bn-buy-btn {
+  background: #0ECB81;
+  color: #fff;
+}
+
+.bn-sell-btn {
+  background: #F6465D;
+  color: #fff;
+}
+
+.bn-buy-btn:hover { opacity: 0.88; }
+.bn-sell-btn:hover { opacity: 0.88; }
+
+.bn-tp-sl-row {
+  display: flex;
+  gap: 12px;
+}
+
+.bn-checkbox-label {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: #848E9C;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.bn-checkbox {
+  accent-color: #F0B90B;
+  width: 13px;
+  height: 13px;
+}
+
+/* ── Account Panel ── */
+.bn-account-panel {
+  padding: 12px;
+}
+
+.bn-account-title {
+  font-size: 13px;
+  font-weight: 600;
+  color: #EAECEF;
+  margin-bottom: 10px;
+}
+
+.bn-account-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 6px;
+}
+
+.bn-account-val {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 12px;
+  color: #EAECEF;
+}
+
+.bn-margin-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: conic-gradient(#0ECB81 0% 100%);
+  display: inline-block;
+}
+
+.bn-account-actions {
+  display: flex;
+  gap: 6px;
+  margin-top: 10px;
+}
+
+.bn-acct-btn {
+  flex: 1;
+  background: #2B3139;
+  border: none;
+  border-radius: 3px;
+  color: #EAECEF;
+  font-size: 11px;
+  font-weight: 500;
+  padding: 6px 4px;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.bn-acct-btn:hover {
+  background: #363C45;
+}
+
+/* ── Utility Colors ── */
+.text-green { color: #0ECB81; }
+.text-red   { color: #F6465D; }
+.bn-muted   { color: #848E9C; }
+
+/* ── Scrollbars ── */
+.bn-ob-asks::-webkit-scrollbar,
+.bn-ob-bids::-webkit-scrollbar,
+.bn-trades-list::-webkit-scrollbar,
+.bn-right-panel::-webkit-scrollbar,
+.bn-stats-bar::-webkit-scrollbar,
+.bn-bottom-tabs::-webkit-scrollbar {
+  width: 4px;
+  height: 4px;
+}
+
+.bn-ob-asks::-webkit-scrollbar-track,
+.bn-ob-bids::-webkit-scrollbar-track,
+.bn-trades-list::-webkit-scrollbar-track,
+.bn-right-panel::-webkit-scrollbar-track,
+.bn-stats-bar::-webkit-scrollbar-track,
+.bn-bottom-tabs::-webkit-scrollbar-track {
+  background: #1E2026;
+}
+
+.bn-ob-asks::-webkit-scrollbar-thumb,
+.bn-ob-bids::-webkit-scrollbar-thumb,
+.bn-trades-list::-webkit-scrollbar-thumb,
+.bn-right-panel::-webkit-scrollbar-thumb,
+.bn-stats-bar::-webkit-scrollbar-thumb,
+.bn-bottom-tabs::-webkit-scrollbar-thumb {
+  background: #363C45;
+  border-radius: 2px;
+}
+
+/* ── Responsive ── */
+@media (max-width: 1200px) {
+  .bn-main-layout { flex-wrap: wrap; }
+  .bn-left-panel,
+  .bn-right-panel,
+  .bn-center-panel {
+    width: 100%;
+    min-width: 0;
+  }
+  .bn-left-panel,
+  .bn-right-panel {
+    border-left: none;
+    border-right: none;
+    border-bottom: 1px solid #2B3139;
+  }
+}
+
+@media (max-width: 1024px) {
+  .bn-right-panel { width: 240px; min-width: 0; }
+  .bn-left-panel  { width: 190px; min-width: 0; }
+}
+
+@media (max-width: 768px) {
+  .bn-main-layout { flex-direction: column; overflow-y: auto; }
+  .bn-left-panel, .bn-right-panel { width: 100%; min-width: 0; border: none; border-bottom: 1px solid #2B3139; }
+  .bn-chart-panel { min-height: 300px; }
+  .bn-chart-container { height: 300px; }
+}

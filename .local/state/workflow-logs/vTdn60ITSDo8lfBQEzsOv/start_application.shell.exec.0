@@ -1,0 +1,7 @@
+[1G[0K⠙[1G[0K
+> chain-iq-frontend@0.1.0 start
+> npx cross-env PORT=5000 HOST=0.0.0.0 DANGEROUSLY_DISABLE_HOST_CHECK=true react-scripts start
+
+[1G[0K⠙[1G[0K[1G[0K⠙[1G[0K⠹[1G[0K⠸[1G[0K[1G[0JNeed to install the following packages:
+cross-env@10.1.0
+Ok to proceed? (y) [20G

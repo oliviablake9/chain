@@ -1,0 +1,879 @@
+Starting Chain-IQ backend (PHP + SQLite)...
+PHP backend started (PID: 73)
+Starting Chain-IQ frontend (React)...
+[1G[0K⠙[1G[0K
+> chain-iq-frontend@0.1.0 start
+> cross-env PORT=5000 HOST=0.0.0.0 DANGEROUSLY_DISABLE_HOST_CHECK=true react-scripts start
+
+[1G[0K⠙[1G[0K[Fri Apr 17 05:36:18 2026] PHP 8.2.29 Development Server (http://127.0.0.1:8000) started
+[baseline-browser-mapping] The data in this module is over two months old.  To ensure accurate Baseline data, please update: `npm i baseline-browser-mapping@latest -D`
+[36mAttempting to bind to HOST environment variable: [33m[1m0.0.0.0[22m[39m[36m[39m
+If this was unintentional, check that you haven't mistakenly set it in your shell.
+Learn more here: [33mhttps://cra.link/advanced-config[39m
+
+Browserslist: browsers data (caniuse-lite) is 6 months old. Please run:
+  npx update-browserslist-db@latest
+  Why you should do it regularly: https://github.com/browserslist/update-db#readme
+(node:120) [DEP_WEBPACK_DEV_SERVER_ON_AFTER_SETUP_MIDDLEWARE] DeprecationWarning: 'onAfterSetupMiddleware' option is deprecated. Please use the 'setupMiddlewares' option.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:120) [DEP_WEBPACK_DEV_SERVER_ON_BEFORE_SETUP_MIDDLEWARE] DeprecationWarning: 'onBeforeSetupMiddleware' option is deprecated. Please use the 'setupMiddlewares' option.
+[2J[3J[H[36mStarting the development server...[39m
+[36m[39m
+[2J[3J[H[32mCompiled successfully![39m
+
+You can now view [1mchain-iq-frontend[22m in the browser.
+
+  [1mLocal:[22m            http://localhost:[1m5000[22m
+  [1mOn Your Network:[22m  http://172.24.0.2:[1m5000[22m
+
+Note that the development build is not optimized.
+To create a production build, use [36mnpm run build[39m.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[Fri Apr 17 05:36:25 2026] 127.0.0.1:47566 Accepted
+[Fri Apr 17 05:36:25 2026] 127.0.0.1:47566 Closing
+[Fri Apr 17 05:36:25 2026] 127.0.0.1:47582 Accepted
+[Fri Apr 17 05:36:25 2026] 127.0.0.1:47582 Closing
+[Fri Apr 17 05:36:25 2026] 127.0.0.1:47584 Accepted
+[Fri Apr 17 05:36:25 2026] 127.0.0.1:47586 Accepted
+[Fri Apr 17 05:36:25 2026] 127.0.0.1:47584 Closing
+[Fri Apr 17 05:36:25 2026] 127.0.0.1:47586 Closing
+[Fri Apr 17 05:36:25 2026] 127.0.0.1:47590 Accepted
+[Fri Apr 17 05:36:25 2026] 127.0.0.1:47600 Accepted
+[Fri Apr 17 05:36:25 2026] 127.0.0.1:47590 Closing
+[Fri Apr 17 05:36:25 2026] 127.0.0.1:47600 Closing
+[Fri Apr 17 05:36:25 2026] 127.0.0.1:47608 Accepted
+[Fri Apr 17 05:36:25 2026] 127.0.0.1:47608 Closing
+[Fri Apr 17 05:36:25 2026] 127.0.0.1:47616 Accepted
+[Fri Apr 17 05:36:25 2026] 127.0.0.1:47616 Closing
+[Fri Apr 17 05:36:25 2026] 127.0.0.1:47626 Accepted
+[Fri Apr 17 05:36:25 2026] 127.0.0.1:47626 Closing
+[Fri Apr 17 05:36:25 2026] 127.0.0.1:47642 Accepted
+[Fri Apr 17 05:36:25 2026] 127.0.0.1:47642 Closing
+[Fri Apr 17 05:36:25 2026] 127.0.0.1:47650 Accepted
+[Fri Apr 17 05:36:25 2026] 127.0.0.1:47658 Accepted
+[Fri Apr 17 05:36:25 2026] 127.0.0.1:47650 Closing
+[Fri Apr 17 05:36:25 2026] 127.0.0.1:47658 Closing
+[2J[3J[HCompiling...
+[2J[3J[H[32mCompiled successfully![39m
+
+You can now view [1mchain-iq-frontend[22m in the browser.
+
+  [1mLocal:[22m            http://localhost:[1m5000[22m
+  [1mOn Your Network:[22m  http://172.24.0.2:[1m5000[22m
+
+Note that the development build is not optimized.
+To create a production build, use [36mnpm run build[39m.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[H[32mCompiled successfully![39m
+
+You can now view [1mchain-iq-frontend[22m in the browser.
+
+  [1mLocal:[22m            http://localhost:[1m5000[22m
+  [1mOn Your Network:[22m  http://172.24.0.2:[1m5000[22m
+
+Note that the development build is not optimized.
+To create a production build, use [36mnpm run build[39m.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[H[32mCompiled successfully![39m
+
+You can now view [1mchain-iq-frontend[22m in the browser.
+
+  [1mLocal:[22m            http://localhost:[1m5000[22m
+  [1mOn Your Network:[22m  http://172.24.0.2:[1m5000[22m
+
+Note that the development build is not optimized.
+To create a production build, use [36mnpm run build[39m.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[H[32mCompiled successfully![39m
+
+You can now view [1mchain-iq-frontend[22m in the browser.
+
+  [1mLocal:[22m            http://localhost:[1m5000[22m
+  [1mOn Your Network:[22m  http://172.24.0.2:[1m5000[22m
+
+Note that the development build is not optimized.
+To create a production build, use [36mnpm run build[39m.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[H[32mCompiled successfully![39m
+
+You can now view [1mchain-iq-frontend[22m in the browser.
+
+  [1mLocal:[22m            http://localhost:[1m5000[22m
+  [1mOn Your Network:[22m  http://172.24.0.2:[1m5000[22m
+
+Note that the development build is not optimized.
+To create a production build, use [36mnpm run build[39m.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[H[32mCompiled successfully![39m
+
+You can now view [1mchain-iq-frontend[22m in the browser.
+
+  [1mLocal:[22m            http://localhost:[1m5000[22m
+  [1mOn Your Network:[22m  http://172.24.0.2:[1m5000[22m
+
+Note that the development build is not optimized.
+To create a production build, use [36mnpm run build[39m.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[Fri Apr 17 05:44:48 2026] 127.0.0.1:39508 Accepted
+[Fri Apr 17 05:44:48 2026] 127.0.0.1:39508 Closing
+[Fri Apr 17 05:44:48 2026] 127.0.0.1:39514 Accepted
+[Fri Apr 17 05:44:48 2026] 127.0.0.1:39514 Closing
+[Fri Apr 17 05:44:48 2026] 127.0.0.1:39522 Accepted
+[Fri Apr 17 05:44:48 2026] 127.0.0.1:39522 Closing
+[Fri Apr 17 05:44:48 2026] 127.0.0.1:39536 Accepted
+[Fri Apr 17 05:44:48 2026] 127.0.0.1:39536 Closing
+[Fri Apr 17 05:44:49 2026] 127.0.0.1:39546 Accepted
+[Fri Apr 17 05:44:49 2026] 127.0.0.1:39546 Closing
+[Fri Apr 17 05:44:49 2026] 127.0.0.1:39548 Accepted
+[Fri Apr 17 05:44:49 2026] 127.0.0.1:39548 Closing
+[Fri Apr 17 05:44:49 2026] 127.0.0.1:39550 Accepted
+[Fri Apr 17 05:44:49 2026] 127.0.0.1:39550 Closing
+[Fri Apr 17 05:44:49 2026] 127.0.0.1:39554 Accepted
+[Fri Apr 17 05:44:49 2026] 127.0.0.1:39554 Closing
+[Fri Apr 17 05:44:49 2026] 127.0.0.1:39566 Accepted
+[Fri Apr 17 05:44:49 2026] 127.0.0.1:39566 Closing
+[Fri Apr 17 05:44:49 2026] 127.0.0.1:39576 Accepted
+[Fri Apr 17 05:44:49 2026] 127.0.0.1:39576 Closing
+[Fri Apr 17 05:44:49 2026] 127.0.0.1:39584 Accepted
+[Fri Apr 17 05:44:49 2026] 127.0.0.1:39594 Accepted
+[Fri Apr 17 05:44:49 2026] 127.0.0.1:39584 Closing
+[Fri Apr 17 05:44:49 2026] 127.0.0.1:39610 Accepted
+[Fri Apr 17 05:44:49 2026] 127.0.0.1:39594 Closing
+[Fri Apr 17 05:44:49 2026] 127.0.0.1:39610 Closing
+[2J[3J[HCompiling...
+[2J[3J[H[32mCompiled successfully![39m
+
+You can now view [1mchain-iq-frontend[22m in the browser.
+
+  [1mLocal:[22m            http://localhost:[1m5000[22m
+  [1mOn Your Network:[22m  http://172.24.0.2:[1m5000[22m
+
+Note that the development build is not optimized.
+To create a production build, use [36mnpm run build[39m.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[H[33mCompiled with warnings.[39m
+[33m[39m
+[eslint] 
+src/components/Modals.js
+  [1mLine 259:59:[22m   The href attribute requires a valid value to be accessible. Provide a valid, navigable address as the href value. If you cannot provide a valid href, but still need the element to resemble a link, use a button and change it with appropriate styles. Learn more: https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/blob/HEAD/docs/rules/anchor-is-valid.md  [33m[4mjsx-a11y/anchor-is-valid[24m[39m
+  [1mLine 259:163:[22m  The href attribute requires a valid value to be accessible. Provide a valid, navigable address as the href value. If you cannot provide a valid href, but still need the element to resemble a link, use a button and change it with appropriate styles. Learn more: https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/blob/HEAD/docs/rules/anchor-is-valid.md  [33m[4mjsx-a11y/anchor-is-valid[24m[39m
+
+Search for the [4m[33mkeywords[39m[24m to learn more about each warning.
+To ignore, add [36m// eslint-disable-next-line[39m to the line before.
+
+[1m[33mWARNING[39m[22m in [eslint] 
+src/components/Modals.js
+  [1mLine 259:59:[22m   The href attribute requires a valid value to be accessible. Provide a valid, navigable address as the href value. If you cannot provide a valid href, but still need the element to resemble a link, use a button and change it with appropriate styles. Learn more: https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/blob/HEAD/docs/rules/anchor-is-valid.md  [33m[4mjsx-a11y/anchor-is-valid[24m[39m
+  [1mLine 259:163:[22m  The href attribute requires a valid value to be accessible. Provide a valid, navigable address as the href value. If you cannot provide a valid href, but still need the element to resemble a link, use a button and change it with appropriate styles. Learn more: https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/blob/HEAD/docs/rules/anchor-is-valid.md  [33m[4mjsx-a11y/anchor-is-valid[24m[39m
+
+webpack compiled with [1m[33m1 warning[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[H[33mCompiled with warnings.[39m
+[33m[39m
+[eslint] 
+src/components/Modals.js
+  [1mLine 259:59:[22m   The href attribute requires a valid value to be accessible. Provide a valid, navigable address as the href value. If you cannot provide a valid href, but still need the element to resemble a link, use a button and change it with appropriate styles. Learn more: https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/blob/HEAD/docs/rules/anchor-is-valid.md  [33m[4mjsx-a11y/anchor-is-valid[24m[39m
+  [1mLine 259:163:[22m  The href attribute requires a valid value to be accessible. Provide a valid, navigable address as the href value. If you cannot provide a valid href, but still need the element to resemble a link, use a button and change it with appropriate styles. Learn more: https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/blob/HEAD/docs/rules/anchor-is-valid.md  [33m[4mjsx-a11y/anchor-is-valid[24m[39m
+
+Search for the [4m[33mkeywords[39m[24m to learn more about each warning.
+To ignore, add [36m// eslint-disable-next-line[39m to the line before.
+
+[1m[33mWARNING[39m[22m in [eslint] 
+src/components/Modals.js
+  [1mLine 259:59:[22m   The href attribute requires a valid value to be accessible. Provide a valid, navigable address as the href value. If you cannot provide a valid href, but still need the element to resemble a link, use a button and change it with appropriate styles. Learn more: https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/blob/HEAD/docs/rules/anchor-is-valid.md  [33m[4mjsx-a11y/anchor-is-valid[24m[39m
+  [1mLine 259:163:[22m  The href attribute requires a valid value to be accessible. Provide a valid, navigable address as the href value. If you cannot provide a valid href, but still need the element to resemble a link, use a button and change it with appropriate styles. Learn more: https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/blob/HEAD/docs/rules/anchor-is-valid.md  [33m[4mjsx-a11y/anchor-is-valid[24m[39m
+
+webpack compiled with [1m[33m1 warning[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[H[33mCompiled with warnings.[39m
+[33m[39m
+[eslint] 
+src/components/Modals.js
+  [1mLine 259:59:[22m   The href attribute requires a valid value to be accessible. Provide a valid, navigable address as the href value. If you cannot provide a valid href, but still need the element to resemble a link, use a button and change it with appropriate styles. Learn more: https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/blob/HEAD/docs/rules/anchor-is-valid.md  [33m[4mjsx-a11y/anchor-is-valid[24m[39m
+  [1mLine 259:163:[22m  The href attribute requires a valid value to be accessible. Provide a valid, navigable address as the href value. If you cannot provide a valid href, but still need the element to resemble a link, use a button and change it with appropriate styles. Learn more: https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/blob/HEAD/docs/rules/anchor-is-valid.md  [33m[4mjsx-a11y/anchor-is-valid[24m[39m
+
+Search for the [4m[33mkeywords[39m[24m to learn more about each warning.
+To ignore, add [36m// eslint-disable-next-line[39m to the line before.
+
+[1m[33mWARNING[39m[22m in [eslint] 
+src/components/Modals.js
+  [1mLine 259:59:[22m   The href attribute requires a valid value to be accessible. Provide a valid, navigable address as the href value. If you cannot provide a valid href, but still need the element to resemble a link, use a button and change it with appropriate styles. Learn more: https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/blob/HEAD/docs/rules/anchor-is-valid.md  [33m[4mjsx-a11y/anchor-is-valid[24m[39m
+  [1mLine 259:163:[22m  The href attribute requires a valid value to be accessible. Provide a valid, navigable address as the href value. If you cannot provide a valid href, but still need the element to resemble a link, use a button and change it with appropriate styles. Learn more: https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/blob/HEAD/docs/rules/anchor-is-valid.md  [33m[4mjsx-a11y/anchor-is-valid[24m[39m
+
+webpack compiled with [1m[33m1 warning[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[H[33mCompiled with warnings.[39m
+[33m[39m
+[eslint] 
+src/components/Modals.js
+  [1mLine 259:59:[22m   The href attribute requires a valid value to be accessible. Provide a valid, navigable address as the href value. If you cannot provide a valid href, but still need the element to resemble a link, use a button and change it with appropriate styles. Learn more: https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/blob/HEAD/docs/rules/anchor-is-valid.md  [33m[4mjsx-a11y/anchor-is-valid[24m[39m
+  [1mLine 259:163:[22m  The href attribute requires a valid value to be accessible. Provide a valid, navigable address as the href value. If you cannot provide a valid href, but still need the element to resemble a link, use a button and change it with appropriate styles. Learn more: https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/blob/HEAD/docs/rules/anchor-is-valid.md  [33m[4mjsx-a11y/anchor-is-valid[24m[39m
+
+Search for the [4m[33mkeywords[39m[24m to learn more about each warning.
+To ignore, add [36m// eslint-disable-next-line[39m to the line before.
+
+[1m[33mWARNING[39m[22m in [eslint] 
+src/components/Modals.js
+  [1mLine 259:59:[22m   The href attribute requires a valid value to be accessible. Provide a valid, navigable address as the href value. If you cannot provide a valid href, but still need the element to resemble a link, use a button and change it with appropriate styles. Learn more: https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/blob/HEAD/docs/rules/anchor-is-valid.md  [33m[4mjsx-a11y/anchor-is-valid[24m[39m
+  [1mLine 259:163:[22m  The href attribute requires a valid value to be accessible. Provide a valid, navigable address as the href value. If you cannot provide a valid href, but still need the element to resemble a link, use a button and change it with appropriate styles. Learn more: https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/blob/HEAD/docs/rules/anchor-is-valid.md  [33m[4mjsx-a11y/anchor-is-valid[24m[39m
+
+webpack compiled with [1m[33m1 warning[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[H[33mCompiled with warnings.[39m
+[33m[39m
+[eslint] 
+src/components/Modals.js
+  [1mLine 259:59:[22m   The href attribute requires a valid value to be accessible. Provide a valid, navigable address as the href value. If you cannot provide a valid href, but still need the element to resemble a link, use a button and change it with appropriate styles. Learn more: https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/blob/HEAD/docs/rules/anchor-is-valid.md  [33m[4mjsx-a11y/anchor-is-valid[24m[39m
+  [1mLine 259:163:[22m  The href attribute requires a valid value to be accessible. Provide a valid, navigable address as the href value. If you cannot provide a valid href, but still need the element to resemble a link, use a button and change it with appropriate styles. Learn more: https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/blob/HEAD/docs/rules/anchor-is-valid.md  [33m[4mjsx-a11y/anchor-is-valid[24m[39m
+
+Search for the [4m[33mkeywords[39m[24m to learn more about each warning.
+To ignore, add [36m// eslint-disable-next-line[39m to the line before.
+
+[1m[33mWARNING[39m[22m in [eslint] 
+src/components/Modals.js
+  [1mLine 259:59:[22m   The href attribute requires a valid value to be accessible. Provide a valid, navigable address as the href value. If you cannot provide a valid href, but still need the element to resemble a link, use a button and change it with appropriate styles. Learn more: https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/blob/HEAD/docs/rules/anchor-is-valid.md  [33m[4mjsx-a11y/anchor-is-valid[24m[39m
+  [1mLine 259:163:[22m  The href attribute requires a valid value to be accessible. Provide a valid, navigable address as the href value. If you cannot provide a valid href, but still need the element to resemble a link, use a button and change it with appropriate styles. Learn more: https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/blob/HEAD/docs/rules/anchor-is-valid.md  [33m[4mjsx-a11y/anchor-is-valid[24m[39m
+
+webpack compiled with [1m[33m1 warning[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[H[31mFailed to compile.[39m
+[31m[39m
+SyntaxError: /home/runner/workspace/chain-iq-frontend/src/components/Modals.js: Unexpected token (819:4)
+[0m [90m 817 |[39m
+ [90m 818 |[39m [36mexport[39m [36mconst[39m [33mCryptoToCardModal[39m [33m=[39m ({ activeModal[33m,[39m setActiveModal[33m,[39m cryptoData[33m,[39m selectedCard }) [33m=>[39m {
+[31m[1m>[22m[39m[90m 819 |[39m     [36mconst[39m [selectedCrypto[33m,[39m setSelectedCrypto] [33m=[39m useState([32m''[39m)[33m;[39m
+ [90m     |[39m     [31m[1m^[22m[39m
+ [90m 820 |[39m     [36mconst[39m [amount[33m,[39m setAmount] [33m=[39m useState([32m''[39m)[33m;[39m
+ [90m 821 |[39m     [36mconst[39m [isSubmitting[33m,[39m setIsSubmitting] [33m=[39m useState([36mfalse[39m)[33m;[39m
+ [90m 822 |[39m     [36mconst[39m [showConfirmation[33m,[39m setShowConfirmation] [33m=[39m useState([36mfalse[39m)[33m;[39m[0m
+[1m[31mERROR[39m[22m in [1m./src/components/Modals.js[39m[22m
+Module build failed (from ./node_modules/babel-loader/lib/index.js):
+SyntaxError: /home/runner/workspace/chain-iq-frontend/src/components/Modals.js: Unexpected token (819:4)
+
+[0m [90m 817 |[39m
+ [90m 818 |[39m [36mexport[39m [36mconst[39m [33mCryptoToCardModal[39m [33m=[39m ({ activeModal[33m,[39m setActiveModal[33m,[39m cryptoData[33m,[39m selectedCard }) [33m=>[39m {
+[31m[1m>[22m[39m[90m 819 |[39m     [36mconst[39m [selectedCrypto[33m,[39m setSelectedCrypto] [33m=[39m useState([32m''[39m)[33m;[39m
+ [90m     |[39m     [31m[1m^[22m[39m
+ [90m 820 |[39m     [36mconst[39m [amount[33m,[39m setAmount] [33m=[39m useState([32m''[39m)[33m;[39m
+ [90m 821 |[39m     [36mconst[39m [isSubmitting[33m,[39m setIsSubmitting] [33m=[39m useState([36mfalse[39m)[33m;[39m
+ [90m 822 |[39m     [36mconst[39m [showConfirmation[33m,[39m setShowConfirmation] [33m=[39m useState([36mfalse[39m)[33m;[39m[0m
+    at constructor (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:367:19)
+    at FlowParserMixin.raise (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:6630:19)
+    at FlowParserMixin.unexpected (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:6650:16)
+    at FlowParserMixin.parseExprAtom (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:11451:16)
+    at FlowParserMixin.parseExprAtom (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:4797:20)
+    at FlowParserMixin.parseExprSubscripts (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:11085:23)
+    at FlowParserMixin.parseUpdate (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:11070:21)
+    at FlowParserMixin.parseMaybeUnary (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:11050:23)
+    at FlowParserMixin.parseMaybeUnaryOrPrivate (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:10903:61)
+    at FlowParserMixin.parseExprOps (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:10908:23)
+    at FlowParserMixin.parseMaybeConditional (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:10885:23)
+    at FlowParserMixin.parseMaybeAssign (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:10835:21)
+    at FlowParserMixin.parseMaybeAssign (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:3582:18)
+    at FlowParserMixin.parseExpressionBase (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:10788:23)
+    at /home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:10784:39
+    at FlowParserMixin.allowInAnd (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:12436:12)
+    at FlowParserMixin.parseExpression (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:10784:17)
+    at FlowParserMixin.jsxParseExpressionContainer (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:4665:31)
+    at FlowParserMixin.jsxParseElementAt (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:4744:36)
+    at FlowParserMixin.jsxParseElement (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:4782:17)
+    at FlowParserMixin.parseExprAtom (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:4792:19)
+    at FlowParserMixin.parseExprSubscripts (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:11085:23)
+    at FlowParserMixin.parseUpdate (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:11070:21)
+    at FlowParserMixin.parseMaybeUnary (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:11050:23)
+    at FlowParserMixin.parseMaybeUnaryOrPrivate (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:10903:61)
+    at FlowParserMixin.parseExprOps (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:10908:23)
+    at FlowParserMixin.parseMaybeConditional (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:10885:23)
+    at FlowParserMixin.parseMaybeAssign (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:10835:21)
+    at /home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:3531:39
+    at FlowParserMixin.tryParse (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:6938:20)
+    at FlowParserMixin.parseMaybeAssign (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:3531:18)
+    at /home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:10804:39
+    at FlowParserMixin.allowInAnd (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:12436:12)
+    at FlowParserMixin.parseMaybeAssignAllowIn (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:10804:17)
+    at FlowParserMixin.parseMaybeAssignAllowInOrVoidPattern (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:12503:17)
+    at FlowParserMixin.parseParenAndDistinguishExpression (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:11683:28)
+    at FlowParserMixin.parseParenAndDistinguishExpression (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:3624:18)
+    at FlowParserMixin.parseExprAtom (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:11335:23)
+    at FlowParserMixin.parseExprAtom (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:4797:20)
+    at FlowParserMixin.parseExprSubscripts (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:11085:23)
+    at FlowParserMixin.parseUpdate (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:11070:21)
+    at FlowParserMixin.parseMaybeUnary (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:11050:23)
+    at FlowParserMixin.parseMaybeUnaryOrPrivate (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:10903:61)
+    at FlowParserMixin.parseExprOps (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:10908:23)
+    at FlowParserMixin.parseMaybeConditional (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:10885:23)
+    at FlowParserMixin.parseMaybeAssign (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:10835:21)
+    at FlowParserMixin.parseMaybeAssign (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:3582:18)
+    at FlowParserMixin.parseExpressionBase (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:10788:23)
+    at /home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:10784:39
+    at FlowParserMixin.allowInAnd (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:12431:16)
+
+[1m[31mERROR[39m[22m in [eslint] 
+src/components/Modals.js
+  [1mLine 819:4:[22m  Parsing error: Unexpected token (819:4)
+
+webpack compiled with [1m[31m2 errors[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[H[33mCompiled with warnings.[39m
+[33m[39m
+[eslint] 
+src/components/Modals.js
+  [1mLine 259:59:[22m   The href attribute requires a valid value to be accessible. Provide a valid, navigable address as the href value. If you cannot provide a valid href, but still need the element to resemble a link, use a button and change it with appropriate styles. Learn more: https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/blob/HEAD/docs/rules/anchor-is-valid.md  [33m[4mjsx-a11y/anchor-is-valid[24m[39m
+  [1mLine 259:163:[22m  The href attribute requires a valid value to be accessible. Provide a valid, navigable address as the href value. If you cannot provide a valid href, but still need the element to resemble a link, use a button and change it with appropriate styles. Learn more: https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/blob/HEAD/docs/rules/anchor-is-valid.md  [33m[4mjsx-a11y/anchor-is-valid[24m[39m
+
+Search for the [4m[33mkeywords[39m[24m to learn more about each warning.
+To ignore, add [36m// eslint-disable-next-line[39m to the line before.
+
+[1m[33mWARNING[39m[22m in [eslint] 
+src/components/Modals.js
+  [1mLine 259:59:[22m   The href attribute requires a valid value to be accessible. Provide a valid, navigable address as the href value. If you cannot provide a valid href, but still need the element to resemble a link, use a button and change it with appropriate styles. Learn more: https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/blob/HEAD/docs/rules/anchor-is-valid.md  [33m[4mjsx-a11y/anchor-is-valid[24m[39m
+  [1mLine 259:163:[22m  The href attribute requires a valid value to be accessible. Provide a valid, navigable address as the href value. If you cannot provide a valid href, but still need the element to resemble a link, use a button and change it with appropriate styles. Learn more: https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/blob/HEAD/docs/rules/anchor-is-valid.md  [33m[4mjsx-a11y/anchor-is-valid[24m[39m
+
+webpack compiled with [1m[33m1 warning[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[H[33mCompiled with warnings.[39m
+[33m[39m
+[eslint] 
+src/components/Modals.js
+  [1mLine 259:59:[22m   The href attribute requires a valid value to be accessible. Provide a valid, navigable address as the href value. If you cannot provide a valid href, but still need the element to resemble a link, use a button and change it with appropriate styles. Learn more: https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/blob/HEAD/docs/rules/anchor-is-valid.md  [33m[4mjsx-a11y/anchor-is-valid[24m[39m
+  [1mLine 259:163:[22m  The href attribute requires a valid value to be accessible. Provide a valid, navigable address as the href value. If you cannot provide a valid href, but still need the element to resemble a link, use a button and change it with appropriate styles. Learn more: https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/blob/HEAD/docs/rules/anchor-is-valid.md  [33m[4mjsx-a11y/anchor-is-valid[24m[39m
+
+Search for the [4m[33mkeywords[39m[24m to learn more about each warning.
+To ignore, add [36m// eslint-disable-next-line[39m to the line before.
+
+[1m[33mWARNING[39m[22m in [eslint] 
+src/components/Modals.js
+  [1mLine 259:59:[22m   The href attribute requires a valid value to be accessible. Provide a valid, navigable address as the href value. If you cannot provide a valid href, but still need the element to resemble a link, use a button and change it with appropriate styles. Learn more: https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/blob/HEAD/docs/rules/anchor-is-valid.md  [33m[4mjsx-a11y/anchor-is-valid[24m[39m
+  [1mLine 259:163:[22m  The href attribute requires a valid value to be accessible. Provide a valid, navigable address as the href value. If you cannot provide a valid href, but still need the element to resemble a link, use a button and change it with appropriate styles. Learn more: https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/blob/HEAD/docs/rules/anchor-is-valid.md  [33m[4mjsx-a11y/anchor-is-valid[24m[39m
+
+webpack compiled with [1m[33m1 warning[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[H[33mCompiled with warnings.[39m
+[33m[39m
+[eslint] 
+src/components/Modals.js
+  [1mLine 259:59:[22m   The href attribute requires a valid value to be accessible. Provide a valid, navigable address as the href value. If you cannot provide a valid href, but still need the element to resemble a link, use a button and change it with appropriate styles. Learn more: https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/blob/HEAD/docs/rules/anchor-is-valid.md  [33m[4mjsx-a11y/anchor-is-valid[24m[39m
+  [1mLine 259:163:[22m  The href attribute requires a valid value to be accessible. Provide a valid, navigable address as the href value. If you cannot provide a valid href, but still need the element to resemble a link, use a button and change it with appropriate styles. Learn more: https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/blob/HEAD/docs/rules/anchor-is-valid.md  [33m[4mjsx-a11y/anchor-is-valid[24m[39m
+
+Search for the [4m[33mkeywords[39m[24m to learn more about each warning.
+To ignore, add [36m// eslint-disable-next-line[39m to the line before.
+
+[1m[33mWARNING[39m[22m in [eslint] 
+src/components/Modals.js
+  [1mLine 259:59:[22m   The href attribute requires a valid value to be accessible. Provide a valid, navigable address as the href value. If you cannot provide a valid href, but still need the element to resemble a link, use a button and change it with appropriate styles. Learn more: https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/blob/HEAD/docs/rules/anchor-is-valid.md  [33m[4mjsx-a11y/anchor-is-valid[24m[39m
+  [1mLine 259:163:[22m  The href attribute requires a valid value to be accessible. Provide a valid, navigable address as the href value. If you cannot provide a valid href, but still need the element to resemble a link, use a button and change it with appropriate styles. Learn more: https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/blob/HEAD/docs/rules/anchor-is-valid.md  [33m[4mjsx-a11y/anchor-is-valid[24m[39m
+
+webpack compiled with [1m[33m1 warning[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[H[33mCompiled with warnings.[39m
+[33m[39m
+[eslint] 
+src/components/Modals.js
+  [1mLine 259:59:[22m   The href attribute requires a valid value to be accessible. Provide a valid, navigable address as the href value. If you cannot provide a valid href, but still need the element to resemble a link, use a button and change it with appropriate styles. Learn more: https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/blob/HEAD/docs/rules/anchor-is-valid.md  [33m[4mjsx-a11y/anchor-is-valid[24m[39m
+  [1mLine 259:163:[22m  The href attribute requires a valid value to be accessible. Provide a valid, navigable address as the href value. If you cannot provide a valid href, but still need the element to resemble a link, use a button and change it with appropriate styles. Learn more: https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/blob/HEAD/docs/rules/anchor-is-valid.md  [33m[4mjsx-a11y/anchor-is-valid[24m[39m
+
+Search for the [4m[33mkeywords[39m[24m to learn more about each warning.
+To ignore, add [36m// eslint-disable-next-line[39m to the line before.
+
+[1m[33mWARNING[39m[22m in [eslint] 
+src/components/Modals.js
+  [1mLine 259:59:[22m   The href attribute requires a valid value to be accessible. Provide a valid, navigable address as the href value. If you cannot provide a valid href, but still need the element to resemble a link, use a button and change it with appropriate styles. Learn more: https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/blob/HEAD/docs/rules/anchor-is-valid.md  [33m[4mjsx-a11y/anchor-is-valid[24m[39m
+  [1mLine 259:163:[22m  The href attribute requires a valid value to be accessible. Provide a valid, navigable address as the href value. If you cannot provide a valid href, but still need the element to resemble a link, use a button and change it with appropriate styles. Learn more: https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/blob/HEAD/docs/rules/anchor-is-valid.md  [33m[4mjsx-a11y/anchor-is-valid[24m[39m
+
+webpack compiled with [1m[33m1 warning[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[H[31mFailed to compile.[39m
+[31m[39m
+SyntaxError: /home/runner/workspace/chain-iq-frontend/src/components/Modals.js: Unexpected token (1072:4)
+[0m [90m 1070 |[39m
+ [90m 1071 |[39m [36mexport[39m [36mconst[39m [33mSetPinModal[39m [33m=[39m ({ activeModal[33m,[39m setActiveModal[33m,[39m selectedCard }) [33m=>[39m {
+[31m[1m>[22m[39m[90m 1072 |[39m     [36mconst[39m [newPin[33m,[39m setNewPin] [33m=[39m useState([32m''[39m)[33m;[39m
+ [90m      |[39m     [31m[1m^[22m[39m
+ [90m 1073 |[39m     [36mconst[39m [confirmPin[33m,[39m setConfirmPin] [33m=[39m useState([32m''[39m)[33m;[39m
+ [90m 1074 |[39m     [36mconst[39m [isSubmitting[33m,[39m setIsSubmitting] [33m=[39m useState([36mfalse[39m)[33m;[39m
+ [90m 1075 |[39m     [36mconst[39m [error[33m,[39m setError] [33m=[39m useState([32m''[39m)[33m;[39m[0m
+[1m[31mERROR[39m[22m in [1m./src/components/Modals.js[39m[22m
+Module build failed (from ./node_modules/babel-loader/lib/index.js):
+SyntaxError: /home/runner/workspace/chain-iq-frontend/src/components/Modals.js: Unexpected token (1072:4)
+
+[0m [90m 1070 |[39m
+ [90m 1071 |[39m [36mexport[39m [36mconst[39m [33mSetPinModal[39m [33m=[39m ({ activeModal[33m,[39m setActiveModal[33m,[39m selectedCard }) [33m=>[39m {
+[31m[1m>[22m[39m[90m 1072 |[39m     [36mconst[39m [newPin[33m,[39m setNewPin] [33m=[39m useState([32m''[39m)[33m;[39m
+ [90m      |[39m     [31m[1m^[22m[39m
+ [90m 1073 |[39m     [36mconst[39m [confirmPin[33m,[39m setConfirmPin] [33m=[39m useState([32m''[39m)[33m;[39m
+ [90m 1074 |[39m     [36mconst[39m [isSubmitting[33m,[39m setIsSubmitting] [33m=[39m useState([36mfalse[39m)[33m;[39m
+ [90m 1075 |[39m     [36mconst[39m [error[33m,[39m setError] [33m=[39m useState([32m''[39m)[33m;[39m[0m
+    at constructor (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:367:19)
+    at FlowParserMixin.raise (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:6630:19)
+    at FlowParserMixin.unexpected (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:6650:16)
+    at FlowParserMixin.parseExprAtom (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:11451:16)
+    at FlowParserMixin.parseExprAtom (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:4797:20)
+    at FlowParserMixin.parseExprSubscripts (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:11085:23)
+    at FlowParserMixin.parseUpdate (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:11070:21)
+    at FlowParserMixin.parseMaybeUnary (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:11050:23)
+    at FlowParserMixin.parseMaybeUnaryOrPrivate (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:10903:61)
+    at FlowParserMixin.parseExprOps (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:10908:23)
+    at FlowParserMixin.parseMaybeConditional (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:10885:23)
+    at FlowParserMixin.parseMaybeAssign (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:10835:21)
+    at FlowParserMixin.parseMaybeAssign (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:3582:18)
+    at FlowParserMixin.parseExpressionBase (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:10788:23)
+    at /home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:10784:39
+    at FlowParserMixin.allowInAnd (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:12436:12)
+    at FlowParserMixin.parseExpression (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:10784:17)
+    at FlowParserMixin.jsxParseExpressionContainer (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:4665:31)
+    at FlowParserMixin.jsxParseElementAt (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:4744:36)
+    at FlowParserMixin.jsxParseElement (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:4782:17)
+    at FlowParserMixin.parseExprAtom (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:4792:19)
+    at FlowParserMixin.parseExprSubscripts (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:11085:23)
+    at FlowParserMixin.parseUpdate (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:11070:21)
+    at FlowParserMixin.parseMaybeUnary (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:11050:23)
+    at FlowParserMixin.parseMaybeUnaryOrPrivate (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:10903:61)
+    at FlowParserMixin.parseExprOps (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:10908:23)
+    at FlowParserMixin.parseMaybeConditional (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:10885:23)
+    at FlowParserMixin.parseMaybeAssign (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:10835:21)
+    at /home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:3531:39
+    at FlowParserMixin.tryParse (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:6938:20)
+    at FlowParserMixin.parseMaybeAssign (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:3531:18)
+    at /home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:10804:39
+    at FlowParserMixin.allowInAnd (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:12436:12)
+    at FlowParserMixin.parseMaybeAssignAllowIn (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:10804:17)
+    at FlowParserMixin.parseMaybeAssignAllowInOrVoidPattern (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:12503:17)
+    at FlowParserMixin.parseParenAndDistinguishExpression (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:11683:28)
+    at FlowParserMixin.parseParenAndDistinguishExpression (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:3624:18)
+    at FlowParserMixin.parseExprAtom (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:11335:23)
+    at FlowParserMixin.parseExprAtom (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:4797:20)
+    at FlowParserMixin.parseExprSubscripts (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:11085:23)
+    at FlowParserMixin.parseUpdate (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:11070:21)
+    at FlowParserMixin.parseMaybeUnary (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:11050:23)
+    at FlowParserMixin.parseMaybeUnaryOrPrivate (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:10903:61)
+    at FlowParserMixin.parseExprOps (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:10908:23)
+    at FlowParserMixin.parseMaybeConditional (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:10885:23)
+    at FlowParserMixin.parseMaybeAssign (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:10835:21)
+    at FlowParserMixin.parseMaybeAssign (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:3582:18)
+    at FlowParserMixin.parseExpressionBase (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:10788:23)
+    at /home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:10784:39
+    at FlowParserMixin.allowInAnd (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:12431:16)
+
+[1m[31mERROR[39m[22m in [eslint] 
+src/components/Modals.js
+  [1mLine 1072:4:[22m  Parsing error: Unexpected token (1072:4)
+
+webpack compiled with [1m[31m2 errors[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[H[33mCompiled with warnings.[39m
+[33m[39m
+[eslint] 
+src/components/Modals.js
+  [1mLine 259:59:[22m   The href attribute requires a valid value to be accessible. Provide a valid, navigable address as the href value. If you cannot provide a valid href, but still need the element to resemble a link, use a button and change it with appropriate styles. Learn more: https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/blob/HEAD/docs/rules/anchor-is-valid.md  [33m[4mjsx-a11y/anchor-is-valid[24m[39m
+  [1mLine 259:163:[22m  The href attribute requires a valid value to be accessible. Provide a valid, navigable address as the href value. If you cannot provide a valid href, but still need the element to resemble a link, use a button and change it with appropriate styles. Learn more: https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/blob/HEAD/docs/rules/anchor-is-valid.md  [33m[4mjsx-a11y/anchor-is-valid[24m[39m
+
+Search for the [4m[33mkeywords[39m[24m to learn more about each warning.
+To ignore, add [36m// eslint-disable-next-line[39m to the line before.
+
+[1m[33mWARNING[39m[22m in [eslint] 
+src/components/Modals.js
+  [1mLine 259:59:[22m   The href attribute requires a valid value to be accessible. Provide a valid, navigable address as the href value. If you cannot provide a valid href, but still need the element to resemble a link, use a button and change it with appropriate styles. Learn more: https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/blob/HEAD/docs/rules/anchor-is-valid.md  [33m[4mjsx-a11y/anchor-is-valid[24m[39m
+  [1mLine 259:163:[22m  The href attribute requires a valid value to be accessible. Provide a valid, navigable address as the href value. If you cannot provide a valid href, but still need the element to resemble a link, use a button and change it with appropriate styles. Learn more: https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/blob/HEAD/docs/rules/anchor-is-valid.md  [33m[4mjsx-a11y/anchor-is-valid[24m[39m
+
+webpack compiled with [1m[33m1 warning[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[H[31mFailed to compile.[39m
+[31m[39m
+SyntaxError: /home/runner/workspace/chain-iq-frontend/src/components/Modals.js: Unexpected token (1268:4)
+[0m [90m 1266 |[39m
+ [90m 1267 |[39m [36mexport[39m [36mconst[39m [33mBankWithdrawalModal[39m [33m=[39m ({ activeModal[33m,[39m setActiveModal }) [33m=>[39m {
+[31m[1m>[22m[39m[90m 1268 |[39m     [36mreturn[39m (
+ [90m      |[39m     [31m[1m^[22m[39m
+ [90m 1269 |[39m         [33m<[39m[33mdiv[39m className[33m=[39m{[32m`modal ${activeModal === 'bank-withdrawal-modal' ? 'active' : ''}`[39m}[33m>[39m
+ [90m 1270 |[39m             [33m<[39m[33mdiv[39m className[33m=[39m[32m"modal-content modal-md"[39m[33m>[39m
+ [90m 1271 |[39m                 [33m<[39m[33mdiv[39m className[33m=[39m[32m"modal-header"[39m[33m>[39m[0m
+[1m[31mERROR[39m[22m in [1m./src/components/Modals.js[39m[22m
+Module build failed (from ./node_modules/babel-loader/lib/index.js):
+SyntaxError: /home/runner/workspace/chain-iq-frontend/src/components/Modals.js: Unexpected token (1268:4)
+
+[0m [90m 1266 |[39m
+ [90m 1267 |[39m [36mexport[39m [36mconst[39m [33mBankWithdrawalModal[39m [33m=[39m ({ activeModal[33m,[39m setActiveModal }) [33m=>[39m {
+[31m[1m>[22m[39m[90m 1268 |[39m     [36mreturn[39m (
+ [90m      |[39m     [31m[1m^[22m[39m
+ [90m 1269 |[39m         [33m<[39m[33mdiv[39m className[33m=[39m{[32m`modal ${activeModal === 'bank-withdrawal-modal' ? 'active' : ''}`[39m}[33m>[39m
+ [90m 1270 |[39m             [33m<[39m[33mdiv[39m className[33m=[39m[32m"modal-content modal-md"[39m[33m>[39m
+ [90m 1271 |[39m                 [33m<[39m[33mdiv[39m className[33m=[39m[32m"modal-header"[39m[33m>[39m[0m
+    at constructor (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:367:19)
+    at FlowParserMixin.raise (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:6630:19)
+    at FlowParserMixin.unexpected (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:6650:16)
+    at FlowParserMixin.parseExprAtom (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:11451:16)
+    at FlowParserMixin.parseExprAtom (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:4797:20)
+    at FlowParserMixin.parseExprSubscripts (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:11085:23)
+    at FlowParserMixin.parseUpdate (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:11070:21)
+    at FlowParserMixin.parseMaybeUnary (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:11050:23)
+    at FlowParserMixin.parseMaybeUnaryOrPrivate (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:10903:61)
+    at FlowParserMixin.parseExprOps (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:10908:23)
+    at FlowParserMixin.parseMaybeConditional (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:10885:23)
+    at FlowParserMixin.parseMaybeAssign (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:10835:21)
+    at FlowParserMixin.parseMaybeAssign (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:3582:18)
+    at FlowParserMixin.parseExpressionBase (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:10788:23)
+    at /home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:10784:39
+    at FlowParserMixin.allowInAnd (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:12436:12)
+    at FlowParserMixin.parseExpression (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:10784:17)
+    at FlowParserMixin.jsxParseExpressionContainer (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:4665:31)
+    at FlowParserMixin.jsxParseElementAt (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:4744:36)
+    at FlowParserMixin.jsxParseElement (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:4782:17)
+    at FlowParserMixin.parseExprAtom (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:4792:19)
+    at FlowParserMixin.parseExprSubscripts (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:11085:23)
+    at FlowParserMixin.parseUpdate (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:11070:21)
+    at FlowParserMixin.parseMaybeUnary (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:11050:23)
+    at FlowParserMixin.parseMaybeUnaryOrPrivate (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:10903:61)
+    at FlowParserMixin.parseExprOps (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:10908:23)
+    at FlowParserMixin.parseMaybeConditional (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:10885:23)
+    at FlowParserMixin.parseMaybeAssign (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:10835:21)
+    at /home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:3531:39
+    at FlowParserMixin.tryParse (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:6938:20)
+    at FlowParserMixin.parseMaybeAssign (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:3531:18)
+    at /home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:10804:39
+    at FlowParserMixin.allowInAnd (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:12436:12)
+    at FlowParserMixin.parseMaybeAssignAllowIn (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:10804:17)
+    at FlowParserMixin.parseMaybeAssignAllowInOrVoidPattern (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:12503:17)
+    at FlowParserMixin.parseParenAndDistinguishExpression (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:11683:28)
+    at FlowParserMixin.parseParenAndDistinguishExpression (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:3624:18)
+    at FlowParserMixin.parseExprAtom (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:11335:23)
+    at FlowParserMixin.parseExprAtom (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:4797:20)
+    at FlowParserMixin.parseExprSubscripts (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:11085:23)
+    at FlowParserMixin.parseUpdate (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:11070:21)
+    at FlowParserMixin.parseMaybeUnary (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:11050:23)
+    at FlowParserMixin.parseMaybeUnaryOrPrivate (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:10903:61)
+    at FlowParserMixin.parseExprOps (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:10908:23)
+    at FlowParserMixin.parseMaybeConditional (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:10885:23)
+    at FlowParserMixin.parseMaybeAssign (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:10835:21)
+    at FlowParserMixin.parseMaybeAssign (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:3582:18)
+    at FlowParserMixin.parseExpressionBase (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:10788:23)
+    at /home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:10784:39
+    at FlowParserMixin.allowInAnd (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:12431:16)
+
+[1m[31mERROR[39m[22m in [eslint] 
+src/components/Modals.js
+  [1mLine 1268:4:[22m  Parsing error: Unexpected token (1268:4)
+
+webpack compiled with [1m[31m2 errors[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[H[33mCompiled with warnings.[39m
+[33m[39m
+[eslint] 
+src/components/Modals.js
+  [1mLine 259:59:[22m   The href attribute requires a valid value to be accessible. Provide a valid, navigable address as the href value. If you cannot provide a valid href, but still need the element to resemble a link, use a button and change it with appropriate styles. Learn more: https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/blob/HEAD/docs/rules/anchor-is-valid.md  [33m[4mjsx-a11y/anchor-is-valid[24m[39m
+  [1mLine 259:163:[22m  The href attribute requires a valid value to be accessible. Provide a valid, navigable address as the href value. If you cannot provide a valid href, but still need the element to resemble a link, use a button and change it with appropriate styles. Learn more: https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/blob/HEAD/docs/rules/anchor-is-valid.md  [33m[4mjsx-a11y/anchor-is-valid[24m[39m
+
+Search for the [4m[33mkeywords[39m[24m to learn more about each warning.
+To ignore, add [36m// eslint-disable-next-line[39m to the line before.
+
+[1m[33mWARNING[39m[22m in [eslint] 
+src/components/Modals.js
+  [1mLine 259:59:[22m   The href attribute requires a valid value to be accessible. Provide a valid, navigable address as the href value. If you cannot provide a valid href, but still need the element to resemble a link, use a button and change it with appropriate styles. Learn more: https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/blob/HEAD/docs/rules/anchor-is-valid.md  [33m[4mjsx-a11y/anchor-is-valid[24m[39m
+  [1mLine 259:163:[22m  The href attribute requires a valid value to be accessible. Provide a valid, navigable address as the href value. If you cannot provide a valid href, but still need the element to resemble a link, use a button and change it with appropriate styles. Learn more: https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/blob/HEAD/docs/rules/anchor-is-valid.md  [33m[4mjsx-a11y/anchor-is-valid[24m[39m
+
+webpack compiled with [1m[33m1 warning[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[H[33mCompiled with warnings.[39m
+[33m[39m
+[eslint] 
+src/components/Modals.js
+  [1mLine 259:59:[22m   The href attribute requires a valid value to be accessible. Provide a valid, navigable address as the href value. If you cannot provide a valid href, but still need the element to resemble a link, use a button and change it with appropriate styles. Learn more: https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/blob/HEAD/docs/rules/anchor-is-valid.md  [33m[4mjsx-a11y/anchor-is-valid[24m[39m
+  [1mLine 259:163:[22m  The href attribute requires a valid value to be accessible. Provide a valid, navigable address as the href value. If you cannot provide a valid href, but still need the element to resemble a link, use a button and change it with appropriate styles. Learn more: https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/blob/HEAD/docs/rules/anchor-is-valid.md  [33m[4mjsx-a11y/anchor-is-valid[24m[39m
+
+Search for the [4m[33mkeywords[39m[24m to learn more about each warning.
+To ignore, add [36m// eslint-disable-next-line[39m to the line before.
+
+[1m[33mWARNING[39m[22m in [eslint] 
+src/components/Modals.js
+  [1mLine 259:59:[22m   The href attribute requires a valid value to be accessible. Provide a valid, navigable address as the href value. If you cannot provide a valid href, but still need the element to resemble a link, use a button and change it with appropriate styles. Learn more: https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/blob/HEAD/docs/rules/anchor-is-valid.md  [33m[4mjsx-a11y/anchor-is-valid[24m[39m
+  [1mLine 259:163:[22m  The href attribute requires a valid value to be accessible. Provide a valid, navigable address as the href value. If you cannot provide a valid href, but still need the element to resemble a link, use a button and change it with appropriate styles. Learn more: https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/blob/HEAD/docs/rules/anchor-is-valid.md  [33m[4mjsx-a11y/anchor-is-valid[24m[39m
+
+webpack compiled with [1m[33m1 warning[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[H[33mCompiled with warnings.[39m
+[33m[39m
+[eslint] 
+src/components/Modals.js
+  [1mLine 259:59:[22m   The href attribute requires a valid value to be accessible. Provide a valid, navigable address as the href value. If you cannot provide a valid href, but still need the element to resemble a link, use a button and change it with appropriate styles. Learn more: https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/blob/HEAD/docs/rules/anchor-is-valid.md  [33m[4mjsx-a11y/anchor-is-valid[24m[39m
+  [1mLine 259:163:[22m  The href attribute requires a valid value to be accessible. Provide a valid, navigable address as the href value. If you cannot provide a valid href, but still need the element to resemble a link, use a button and change it with appropriate styles. Learn more: https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/blob/HEAD/docs/rules/anchor-is-valid.md  [33m[4mjsx-a11y/anchor-is-valid[24m[39m
+
+Search for the [4m[33mkeywords[39m[24m to learn more about each warning.
+To ignore, add [36m// eslint-disable-next-line[39m to the line before.
+
+[1m[33mWARNING[39m[22m in [eslint] 
+src/components/Modals.js
+  [1mLine 259:59:[22m   The href attribute requires a valid value to be accessible. Provide a valid, navigable address as the href value. If you cannot provide a valid href, but still need the element to resemble a link, use a button and change it with appropriate styles. Learn more: https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/blob/HEAD/docs/rules/anchor-is-valid.md  [33m[4mjsx-a11y/anchor-is-valid[24m[39m
+  [1mLine 259:163:[22m  The href attribute requires a valid value to be accessible. Provide a valid, navigable address as the href value. If you cannot provide a valid href, but still need the element to resemble a link, use a button and change it with appropriate styles. Learn more: https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/blob/HEAD/docs/rules/anchor-is-valid.md  [33m[4mjsx-a11y/anchor-is-valid[24m[39m
+
+webpack compiled with [1m[33m1 warning[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[H[33mCompiled with warnings.[39m
+[33m[39m
+[eslint] 
+src/components/Modals.js
+  [1mLine 259:59:[22m   The href attribute requires a valid value to be accessible. Provide a valid, navigable address as the href value. If you cannot provide a valid href, but still need the element to resemble a link, use a button and change it with appropriate styles. Learn more: https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/blob/HEAD/docs/rules/anchor-is-valid.md  [33m[4mjsx-a11y/anchor-is-valid[24m[39m
+  [1mLine 259:163:[22m  The href attribute requires a valid value to be accessible. Provide a valid, navigable address as the href value. If you cannot provide a valid href, but still need the element to resemble a link, use a button and change it with appropriate styles. Learn more: https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/blob/HEAD/docs/rules/anchor-is-valid.md  [33m[4mjsx-a11y/anchor-is-valid[24m[39m
+
+Search for the [4m[33mkeywords[39m[24m to learn more about each warning.
+To ignore, add [36m// eslint-disable-next-line[39m to the line before.
+
+[1m[33mWARNING[39m[22m in [eslint] 
+src/components/Modals.js
+  [1mLine 259:59:[22m   The href attribute requires a valid value to be accessible. Provide a valid, navigable address as the href value. If you cannot provide a valid href, but still need the element to resemble a link, use a button and change it with appropriate styles. Learn more: https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/blob/HEAD/docs/rules/anchor-is-valid.md  [33m[4mjsx-a11y/anchor-is-valid[24m[39m
+  [1mLine 259:163:[22m  The href attribute requires a valid value to be accessible. Provide a valid, navigable address as the href value. If you cannot provide a valid href, but still need the element to resemble a link, use a button and change it with appropriate styles. Learn more: https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/blob/HEAD/docs/rules/anchor-is-valid.md  [33m[4mjsx-a11y/anchor-is-valid[24m[39m
+
+webpack compiled with [1m[33m1 warning[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[H[33mCompiled with warnings.[39m
+[33m[39m
+[eslint] 
+src/components/Modals.js
+  [1mLine 259:59:[22m   The href attribute requires a valid value to be accessible. Provide a valid, navigable address as the href value. If you cannot provide a valid href, but still need the element to resemble a link, use a button and change it with appropriate styles. Learn more: https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/blob/HEAD/docs/rules/anchor-is-valid.md  [33m[4mjsx-a11y/anchor-is-valid[24m[39m
+  [1mLine 259:163:[22m  The href attribute requires a valid value to be accessible. Provide a valid, navigable address as the href value. If you cannot provide a valid href, but still need the element to resemble a link, use a button and change it with appropriate styles. Learn more: https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/blob/HEAD/docs/rules/anchor-is-valid.md  [33m[4mjsx-a11y/anchor-is-valid[24m[39m
+
+Search for the [4m[33mkeywords[39m[24m to learn more about each warning.
+To ignore, add [36m// eslint-disable-next-line[39m to the line before.
+
+[1m[33mWARNING[39m[22m in [eslint] 
+src/components/Modals.js
+  [1mLine 259:59:[22m   The href attribute requires a valid value to be accessible. Provide a valid, navigable address as the href value. If you cannot provide a valid href, but still need the element to resemble a link, use a button and change it with appropriate styles. Learn more: https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/blob/HEAD/docs/rules/anchor-is-valid.md  [33m[4mjsx-a11y/anchor-is-valid[24m[39m
+  [1mLine 259:163:[22m  The href attribute requires a valid value to be accessible. Provide a valid, navigable address as the href value. If you cannot provide a valid href, but still need the element to resemble a link, use a button and change it with appropriate styles. Learn more: https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/blob/HEAD/docs/rules/anchor-is-valid.md  [33m[4mjsx-a11y/anchor-is-valid[24m[39m
+
+webpack compiled with [1m[33m1 warning[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[H[33mCompiled with warnings.[39m
+[33m[39m
+[eslint] 
+src/components/Modals.js
+  [1mLine 259:59:[22m   The href attribute requires a valid value to be accessible. Provide a valid, navigable address as the href value. If you cannot provide a valid href, but still need the element to resemble a link, use a button and change it with appropriate styles. Learn more: https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/blob/HEAD/docs/rules/anchor-is-valid.md  [33m[4mjsx-a11y/anchor-is-valid[24m[39m
+  [1mLine 259:163:[22m  The href attribute requires a valid value to be accessible. Provide a valid, navigable address as the href value. If you cannot provide a valid href, but still need the element to resemble a link, use a button and change it with appropriate styles. Learn more: https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/blob/HEAD/docs/rules/anchor-is-valid.md  [33m[4mjsx-a11y/anchor-is-valid[24m[39m
+
+Search for the [4m[33mkeywords[39m[24m to learn more about each warning.
+To ignore, add [36m// eslint-disable-next-line[39m to the line before.
+
+[1m[33mWARNING[39m[22m in [eslint] 
+src/components/Modals.js
+  [1mLine 259:59:[22m   The href attribute requires a valid value to be accessible. Provide a valid, navigable address as the href value. If you cannot provide a valid href, but still need the element to resemble a link, use a button and change it with appropriate styles. Learn more: https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/blob/HEAD/docs/rules/anchor-is-valid.md  [33m[4mjsx-a11y/anchor-is-valid[24m[39m
+  [1mLine 259:163:[22m  The href attribute requires a valid value to be accessible. Provide a valid, navigable address as the href value. If you cannot provide a valid href, but still need the element to resemble a link, use a button and change it with appropriate styles. Learn more: https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/blob/HEAD/docs/rules/anchor-is-valid.md  [33m[4mjsx-a11y/anchor-is-valid[24m[39m
+
+webpack compiled with [1m[33m1 warning[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[H[33mCompiled with warnings.[39m
+[33m[39m
+[eslint] 
+src/components/Modals.js
+  [1mLine 259:59:[22m   The href attribute requires a valid value to be accessible. Provide a valid, navigable address as the href value. If you cannot provide a valid href, but still need the element to resemble a link, use a button and change it with appropriate styles. Learn more: https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/blob/HEAD/docs/rules/anchor-is-valid.md  [33m[4mjsx-a11y/anchor-is-valid[24m[39m
+  [1mLine 259:163:[22m  The href attribute requires a valid value to be accessible. Provide a valid, navigable address as the href value. If you cannot provide a valid href, but still need the element to resemble a link, use a button and change it with appropriate styles. Learn more: https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/blob/HEAD/docs/rules/anchor-is-valid.md  [33m[4mjsx-a11y/anchor-is-valid[24m[39m
+
+Search for the [4m[33mkeywords[39m[24m to learn more about each warning.
+To ignore, add [36m// eslint-disable-next-line[39m to the line before.
+
+[1m[33mWARNING[39m[22m in [eslint] 
+src/components/Modals.js
+  [1mLine 259:59:[22m   The href attribute requires a valid value to be accessible. Provide a valid, navigable address as the href value. If you cannot provide a valid href, but still need the element to resemble a link, use a button and change it with appropriate styles. Learn more: https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/blob/HEAD/docs/rules/anchor-is-valid.md  [33m[4mjsx-a11y/anchor-is-valid[24m[39m
+  [1mLine 259:163:[22m  The href attribute requires a valid value to be accessible. Provide a valid, navigable address as the href value. If you cannot provide a valid href, but still need the element to resemble a link, use a button and change it with appropriate styles. Learn more: https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/blob/HEAD/docs/rules/anchor-is-valid.md  [33m[4mjsx-a11y/anchor-is-valid[24m[39m
+
+webpack compiled with [1m[33m1 warning[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[H[31mFailed to compile.[39m
+[31m[39m
+SyntaxError: /home/runner/workspace/chain-iq-frontend/src/components/Modals.js: Unexpected token (1876:4)
+[0m [90m 1874 |[39m
+ [90m 1875 |[39m [36mexport[39m [36mconst[39m [33mChangeNameModal[39m [33m=[39m ({ activeModal[33m,[39m setActiveModal }) [33m=>[39m {
+[31m[1m>[22m[39m[90m 1876 |[39m     [36mconst[39m { currentUser[33m,[39m updateCurrentUser } [33m=[39m useContext([33mDataContext[39m)[33m;[39m
+ [90m      |[39m     [31m[1m^[22m[39m
+ [90m 1877 |[39m     [36mconst[39m [newName[33m,[39m setNewName] [33m=[39m useState([32m''[39m)[33m;[39m
+ [90m 1878 |[39m     [36mconst[39m [error[33m,[39m setError] [33m=[39m useState([32m''[39m)[33m;[39m
+ [90m 1879 |[39m     [36mconst[39m [success[33m,[39m setSuccess] [33m=[39m useState([32m''[39m)[33m;[39m[0m
+[1m[31mERROR[39m[22m in [1m./src/components/Modals.js[39m[22m
+Module build failed (from ./node_modules/babel-loader/lib/index.js):
+SyntaxError: /home/runner/workspace/chain-iq-frontend/src/components/Modals.js: Unexpected token (1876:4)
+
+[0m [90m 1874 |[39m
+ [90m 1875 |[39m [36mexport[39m [36mconst[39m [33mChangeNameModal[39m [33m=[39m ({ activeModal[33m,[39m setActiveModal }) [33m=>[39m {
+[31m[1m>[22m[39m[90m 1876 |[39m     [36mconst[39m { currentUser[33m,[39m updateCurrentUser } [33m=[39m useContext([33mDataContext[39m)[33m;[39m
+ [90m      |[39m     [31m[1m^[22m[39m
+ [90m 1877 |[39m     [36mconst[39m [newName[33m,[39m setNewName] [33m=[39m useState([32m''[39m)[33m;[39m
+ [90m 1878 |[39m     [36mconst[39m [error[33m,[39m setError] [33m=[39m useState([32m''[39m)[33m;[39m
+ [90m 1879 |[39m     [36mconst[39m [success[33m,[39m setSuccess] [33m=[39m useState([32m''[39m)[33m;[39m[0m
+    at constructor (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:367:19)
+    at FlowParserMixin.raise (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:6630:19)
+    at FlowParserMixin.unexpected (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:6650:16)
+    at FlowParserMixin.parseExprAtom (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:11451:16)
+    at FlowParserMixin.parseExprAtom (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:4797:20)
+    at FlowParserMixin.parseExprSubscripts (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:11085:23)
+    at FlowParserMixin.parseUpdate (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:11070:21)
+    at FlowParserMixin.parseMaybeUnary (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:11050:23)
+    at FlowParserMixin.parseMaybeUnaryOrPrivate (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:10903:61)
+    at FlowParserMixin.parseExprOps (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:10908:23)
+    at FlowParserMixin.parseMaybeConditional (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:10885:23)
+    at FlowParserMixin.parseMaybeAssign (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:10835:21)
+    at FlowParserMixin.parseMaybeAssign (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:3582:18)
+    at FlowParserMixin.parseExpressionBase (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:10788:23)
+    at /home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:10784:39
+    at FlowParserMixin.allowInAnd (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:12436:12)
+    at FlowParserMixin.parseExpression (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:10784:17)
+    at FlowParserMixin.jsxParseExpressionContainer (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:4665:31)
+    at FlowParserMixin.jsxParseElementAt (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:4744:36)
+    at FlowParserMixin.jsxParseElement (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:4782:17)
+    at FlowParserMixin.parseExprAtom (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:4792:19)
+    at FlowParserMixin.parseExprSubscripts (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:11085:23)
+    at FlowParserMixin.parseUpdate (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:11070:21)
+    at FlowParserMixin.parseMaybeUnary (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:11050:23)
+    at FlowParserMixin.parseMaybeUnaryOrPrivate (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:10903:61)
+    at FlowParserMixin.parseExprOps (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:10908:23)
+    at FlowParserMixin.parseMaybeConditional (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:10885:23)
+    at FlowParserMixin.parseMaybeAssign (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:10835:21)
+    at /home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:3531:39
+    at FlowParserMixin.tryParse (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:6938:20)
+    at FlowParserMixin.parseMaybeAssign (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:3531:18)
+    at /home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:10804:39
+    at FlowParserMixin.allowInAnd (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:12436:12)
+    at FlowParserMixin.parseMaybeAssignAllowIn (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:10804:17)
+    at FlowParserMixin.parseMaybeAssignAllowInOrVoidPattern (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:12503:17)
+    at FlowParserMixin.parseParenAndDistinguishExpression (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:11683:28)
+    at FlowParserMixin.parseParenAndDistinguishExpression (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:3624:18)
+    at FlowParserMixin.parseExprAtom (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:11335:23)
+    at FlowParserMixin.parseExprAtom (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:4797:20)
+    at FlowParserMixin.parseExprSubscripts (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:11085:23)
+    at FlowParserMixin.parseUpdate (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:11070:21)
+    at FlowParserMixin.parseMaybeUnary (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:11050:23)
+    at FlowParserMixin.parseMaybeUnaryOrPrivate (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:10903:61)
+    at FlowParserMixin.parseExprOps (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:10908:23)
+    at FlowParserMixin.parseMaybeConditional (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:10885:23)
+    at FlowParserMixin.parseMaybeAssign (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:10835:21)
+    at FlowParserMixin.parseMaybeAssign (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:3582:18)
+    at FlowParserMixin.parseExpressionBase (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:10788:23)
+    at /home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:10784:39
+    at FlowParserMixin.allowInAnd (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:12431:16)
+
+[1m[31mERROR[39m[22m in [eslint] 
+src/components/Modals.js
+  [1mLine 1876:4:[22m  Parsing error: Unexpected token (1876:4)
+
+webpack compiled with [1m[31m2 errors[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[H[33mCompiled with warnings.[39m
+[33m[39m
+[eslint] 
+src/components/Modals.js
+  [1mLine 259:59:[22m   The href attribute requires a valid value to be accessible. Provide a valid, navigable address as the href value. If you cannot provide a valid href, but still need the element to resemble a link, use a button and change it with appropriate styles. Learn more: https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/blob/HEAD/docs/rules/anchor-is-valid.md  [33m[4mjsx-a11y/anchor-is-valid[24m[39m
+  [1mLine 259:163:[22m  The href attribute requires a valid value to be accessible. Provide a valid, navigable address as the href value. If you cannot provide a valid href, but still need the element to resemble a link, use a button and change it with appropriate styles. Learn more: https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/blob/HEAD/docs/rules/anchor-is-valid.md  [33m[4mjsx-a11y/anchor-is-valid[24m[39m
+
+Search for the [4m[33mkeywords[39m[24m to learn more about each warning.
+To ignore, add [36m// eslint-disable-next-line[39m to the line before.
+
+[1m[33mWARNING[39m[22m in [eslint] 
+src/components/Modals.js
+  [1mLine 259:59:[22m   The href attribute requires a valid value to be accessible. Provide a valid, navigable address as the href value. If you cannot provide a valid href, but still need the element to resemble a link, use a button and change it with appropriate styles. Learn more: https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/blob/HEAD/docs/rules/anchor-is-valid.md  [33m[4mjsx-a11y/anchor-is-valid[24m[39m
+  [1mLine 259:163:[22m  The href attribute requires a valid value to be accessible. Provide a valid, navigable address as the href value. If you cannot provide a valid href, but still need the element to resemble a link, use a button and change it with appropriate styles. Learn more: https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/blob/HEAD/docs/rules/anchor-is-valid.md  [33m[4mjsx-a11y/anchor-is-valid[24m[39m
+
+webpack compiled with [1m[33m1 warning[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[H[31mFailed to compile.[39m
+[31m[39m
+SyntaxError: /home/runner/workspace/chain-iq-frontend/src/components/Modals.js: Unexpected token (286:4)
+[0m [90m 284 |[39m
+ [90m 285 |[39m [36mexport[39m [36mconst[39m [33mNotificationModal[39m [33m=[39m ({ activeModal[33m,[39m setActiveModal[33m,[39m title[33m,[39m message[33m,[39m type [33m=[39m [32m'info'[39m }) [33m=>[39m {
+[31m[1m>[22m[39m[90m 286 |[39m     [36mconst[39m getIcon [33m=[39m () [33m=>[39m {
+ [90m     |[39m     [31m[1m^[22m[39m
+ [90m 287 |[39m         [36mswitch[39m (type) {
+ [90m 288 |[39m             [36mcase[39m [32m'success'[39m[33m:[39m
+ [90m 289 |[39m                 [36mreturn[39m [32m'fas fa-check-circle text-green-400'[39m[33m;[39m[0m
+[1m[31mERROR[39m[22m in [1m./src/components/Modals.js[39m[22m
+Module build failed (from ./node_modules/babel-loader/lib/index.js):
+SyntaxError: /home/runner/workspace/chain-iq-frontend/src/components/Modals.js: Unexpected token (286:4)
+
+[0m [90m 284 |[39m
+ [90m 285 |[39m [36mexport[39m [36mconst[39m [33mNotificationModal[39m [33m=[39m ({ activeModal[33m,[39m setActiveModal[33m,[39m title[33m,[39m message[33m,[39m type [33m=[39m [32m'info'[39m }) [33m=>[39m {
+[31m[1m>[22m[39m[90m 286 |[39m     [36mconst[39m getIcon [33m=[39m () [33m=>[39m {
+ [90m     |[39m     [31m[1m^[22m[39m
+ [90m 287 |[39m         [36mswitch[39m (type) {
+ [90m 288 |[39m             [36mcase[39m [32m'success'[39m[33m:[39m
+ [90m 289 |[39m                 [36mreturn[39m [32m'fas fa-check-circle text-green-400'[39m[33m;[39m[0m
+    at constructor (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:367:19)
+    at FlowParserMixin.raise (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:6630:19)
+    at FlowParserMixin.unexpected (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:6650:16)
+    at FlowParserMixin.parseExprAtom (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:11451:16)
+    at FlowParserMixin.parseExprAtom (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:4797:20)
+    at FlowParserMixin.parseExprSubscripts (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:11085:23)
+    at FlowParserMixin.parseUpdate (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:11070:21)
+    at FlowParserMixin.parseMaybeUnary (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:11050:23)
+    at FlowParserMixin.parseMaybeUnaryOrPrivate (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:10903:61)
+    at FlowParserMixin.parseExprOps (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:10908:23)
+    at FlowParserMixin.parseMaybeConditional (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:10885:23)
+    at FlowParserMixin.parseMaybeAssign (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:10835:21)
+    at FlowParserMixin.parseMaybeAssign (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:3582:18)
+    at FlowParserMixin.parseExpressionBase (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:10788:23)
+    at /home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:10784:39
+    at FlowParserMixin.allowInAnd (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:12436:12)
+    at FlowParserMixin.parseExpression (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:10784:17)
+    at FlowParserMixin.jsxParseExpressionContainer (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:4665:31)
+    at FlowParserMixin.jsxParseElementAt (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:4744:36)
+    at FlowParserMixin.jsxParseElement (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:4782:17)
+    at FlowParserMixin.parseExprAtom (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:4792:19)
+    at FlowParserMixin.parseExprSubscripts (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:11085:23)
+    at FlowParserMixin.parseUpdate (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:11070:21)
+    at FlowParserMixin.parseMaybeUnary (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:11050:23)
+    at FlowParserMixin.parseMaybeUnaryOrPrivate (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:10903:61)
+    at FlowParserMixin.parseExprOps (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:10908:23)
+    at FlowParserMixin.parseMaybeConditional (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:10885:23)
+    at FlowParserMixin.parseMaybeAssign (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:10835:21)
+    at /home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:3531:39
+    at FlowParserMixin.tryParse (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:6938:20)
+    at FlowParserMixin.parseMaybeAssign (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:3531:18)
+    at /home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:10804:39
+    at FlowParserMixin.allowInAnd (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:12436:12)
+    at FlowParserMixin.parseMaybeAssignAllowIn (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:10804:17)
+    at FlowParserMixin.parseMaybeAssignAllowInOrVoidPattern (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:12503:17)
+    at FlowParserMixin.parseParenAndDistinguishExpression (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:11683:28)
+    at FlowParserMixin.parseParenAndDistinguishExpression (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:3624:18)
+    at FlowParserMixin.parseExprAtom (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:11335:23)
+    at FlowParserMixin.parseExprAtom (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:4797:20)
+    at FlowParserMixin.parseExprSubscripts (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:11085:23)
+    at FlowParserMixin.parseUpdate (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:11070:21)
+    at FlowParserMixin.parseMaybeUnary (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:11050:23)
+    at FlowParserMixin.parseMaybeUnaryOrPrivate (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:10903:61)
+    at FlowParserMixin.parseExprOps (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:10908:23)
+    at FlowParserMixin.parseMaybeConditional (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:10885:23)
+    at FlowParserMixin.parseMaybeAssign (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:10835:21)
+    at FlowParserMixin.parseMaybeAssign (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:3582:18)
+    at FlowParserMixin.parseExpressionBase (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:10788:23)
+    at /home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:10784:39
+    at FlowParserMixin.allowInAnd (/home/runner/workspace/chain-iq-frontend/node_modules/@babel/parser/lib/index.js:12431:16)
+
+[1m[31mERROR[39m[22m in [eslint] 
+src/components/Modals.js
+  [1mLine 286:4:[22m  Parsing error: Unexpected token (286:4)
+
+webpack compiled with [1m[31m2 errors[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[H[33mCompiled with warnings.[39m
+[33m[39m
+[eslint] 
+src/components/Modals.js
+  [1mLine 260:59:[22m   The href attribute requires a valid value to be accessible. Provide a valid, navigable address as the href value. If you cannot provide a valid href, but still need the element to resemble a link, use a button and change it with appropriate styles. Learn more: https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/blob/HEAD/docs/rules/anchor-is-valid.md  [33m[4mjsx-a11y/anchor-is-valid[24m[39m
+  [1mLine 260:163:[22m  The href attribute requires a valid value to be accessible. Provide a valid, navigable address as the href value. If you cannot provide a valid href, but still need the element to resemble a link, use a button and change it with appropriate styles. Learn more: https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/blob/HEAD/docs/rules/anchor-is-valid.md  [33m[4mjsx-a11y/anchor-is-valid[24m[39m
+
+Search for the [4m[33mkeywords[39m[24m to learn more about each warning.
+To ignore, add [36m// eslint-disable-next-line[39m to the line before.
+
+[1m[33mWARNING[39m[22m in [eslint] 
+src/components/Modals.js
+  [1mLine 260:59:[22m   The href attribute requires a valid value to be accessible. Provide a valid, navigable address as the href value. If you cannot provide a valid href, but still need the element to resemble a link, use a button and change it with appropriate styles. Learn more: https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/blob/HEAD/docs/rules/anchor-is-valid.md  [33m[4mjsx-a11y/anchor-is-valid[24m[39m
+  [1mLine 260:163:[22m  The href attribute requires a valid value to be accessible. Provide a valid, navigable address as the href value. If you cannot provide a valid href, but still need the element to resemble a link, use a button and change it with appropriate styles. Learn more: https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/blob/HEAD/docs/rules/anchor-is-valid.md  [33m[4mjsx-a11y/anchor-is-valid[24m[39m
+
+webpack compiled with [1m[33m1 warning[39m[22m
